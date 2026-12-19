@@ -353,12 +353,12 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
         }
         Row(Modifier.fillMaxWidth().padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = { showAttach = true }) {
-                DixlenIcon(DxIcon.Attach,MaterialTheme.colorScheme.onSurfaceVariant,size=26.dp)
+                DixlenIcon(DxIcon.Attach,MaterialTheme.colorScheme.onSurfaceVariant,size=DesignTokens.Component.Icon)
             }
             OutlinedTextField(draft, { draft = it }, placeholder = { Text("Message") },
                 modifier = Modifier.weight(1f), shape = RoundedCornerShape(24.dp), maxLines = 4)
             Spacer(Modifier.width(6.dp))
-            Box(Modifier.size(48.dp).clip(CircleShape).background(Violet)
+            Box(Modifier.size(DesignTokens.Component.ReelsRailTarget).clip(CircleShape).background(Violet)
                 .clickable { sendText(draft) }, contentAlignment = Alignment.Center) {
                 DixlenIcon(DxIcon.Send,Color.White,size=23.dp,filled=true)
             }

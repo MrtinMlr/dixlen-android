@@ -16,7 +16,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.Text
+import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
@@ -26,36 +28,53 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 
-val Violet = Color(0xFF615DFA)
-val VioletDark = Color(0xFF4A47D6)
+val Violet = DesignTokens.Light.Accent
+val VioletDark = DesignTokens.Light.AccentHover
 
 @Composable
 fun DixlenTheme(dark: Boolean, content: @Composable () -> Unit) {
+    val c = if (dark) DesignTokens.Dark else DesignTokens.Light
     val scheme = if (dark) darkColorScheme(
-        primary = Violet, onPrimary = Color.White,
-        background = Color.Black, surface = Color.Black,
-        surfaceVariant = Color(0xFF1C1C22), onBackground = Color(0xFFF5F5F7),
-        onSurface = Color(0xFFF5F5F7), onSurfaceVariant = Color(0xFFA7A7B3),
-        outline = Color(0xFF26262E),
+        primary = c.Accent, onPrimary = c.OnAccent, background = c.Bg, surface = c.Surface,
+        surfaceVariant = c.SurfaceAlt, onBackground = c.Text, onSurface = c.Text,
+        onSurfaceVariant = c.TextMuted, outline = c.Border, error = c.Danger,
+        errorContainer = c.DangerSoft, onErrorContainer = c.Danger,
     ) else lightColorScheme(
-        primary = Violet, onPrimary = Color.White,
-        background = Color.White, surface = Color.White,
-        surfaceVariant = Color(0xFFF0F0F5), onBackground = Color(0xFF0F0F14),
-        onSurface = Color(0xFF0F0F14), onSurfaceVariant = Color(0xFF737380),
-        outline = Color(0xFFE4E4EA),
+        primary = c.Accent, onPrimary = c.OnAccent, background = c.Bg, surface = c.Surface,
+        surfaceVariant = c.SurfaceAlt, onBackground = c.Text, onSurface = c.Text,
+        onSurfaceVariant = c.TextMuted, outline = c.Border, error = c.Danger,
+        errorContainer = c.DangerSoft, onErrorContainer = c.Danger,
     )
-    MaterialTheme(colorScheme = scheme, content = content)
+    MaterialTheme(
+        colorScheme = scheme,
+        typography = Typography(
+            bodyLarge = TextStyle(fontSize = DesignTokens.Type.BodyEmphasis),
+            bodyMedium = TextStyle(fontSize = DesignTokens.Type.Body),
+            bodySmall = TextStyle(fontSize = DesignTokens.Type.Secondary),
+            labelSmall = TextStyle(fontSize = DesignTokens.Type.Caption),
+            titleMedium = TextStyle(fontSize = DesignTokens.Type.CardTitle, fontWeight = FontWeight.Bold),
+            titleLarge = TextStyle(fontSize = DesignTokens.Type.PageTitle, fontWeight = FontWeight.Bold),
+            headlineSmall = TextStyle(fontSize = DesignTokens.Type.LargeTitle, fontWeight = FontWeight.Bold),
+        ),
+        shapes = Shapes(
+            small = RoundedCornerShape(DesignTokens.Radius.Control),
+            medium = RoundedCornerShape(DesignTokens.Radius.Card),
+            large = RoundedCornerShape(DesignTokens.Radius.Sheet),
+        ),
+        content = content,
+    )
 }
 
 @Composable
 fun Avatar(url: String?, name: String, size: Int = 44, ring: Boolean = false, onClick: (() -> Unit)? = null) {
     val mod = Modifier.size(size.dp)
-        .then(if (ring) Modifier.background(Brush.linearGradient(listOf(Color(0xFFFFB020), Color(0xFFFF2D78), Violet)), CircleShape).padding(2.5.dp) else Modifier)
+        .then(if (ring) Modifier.background(Brush.linearGradient(DesignTokens.StoryRing), CircleShape).padding(2.5.dp) else Modifier)
         .clip(CircleShape)
         .background(Violet.copy(alpha = 0.25f))
         .then(if (onClick != null) Modifier.clickable { onClick() } else Modifier)
@@ -91,7 +110,7 @@ fun LoadingBox(text: String = "Loading…") {
 fun EmptyBox(title: String, subtitle: String) {
     Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(title, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+            Text(title, fontWeight = FontWeight.Bold, fontSize = DesignTokens.Type.CardTitle)
             Spacer(Modifier.height(6.dp))
             Text(subtitle, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
@@ -103,7 +122,7 @@ fun ErrorBar(message: String?, onRetry: () -> Unit) {
     if (message == null) return
     Row(
         Modifier.fillMaxWidth().padding(12.dp)
-            .clip(RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(DesignTokens.Radius.Card))
             .background(MaterialTheme.colorScheme.errorContainer)
             .clickable { onRetry() }.padding(12.dp),
         verticalAlignment = Alignment.CenterVertically,

@@ -137,18 +137,18 @@ fun Root() {
             if (showBar) {
                 Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface.copy(alpha=.94f))) {
                     Box(Modifier.fillMaxWidth().height(0.7.dp).background(MaterialTheme.colorScheme.outline))
-                    Row(Modifier.fillMaxWidth().height(56.dp).padding(horizontal=6.dp), horizontalArrangement=Arrangement.SpaceAround, verticalAlignment=Alignment.CenterVertically) {
+                    Row(Modifier.fillMaxWidth().height(DesignTokens.Component.BottomNavHeight).padding(horizontal=6.dp), horizontalArrangement=Arrangement.SpaceAround, verticalAlignment=Alignment.CenterVertically) {
                         mainTabs.forEach { (target,labelIcon) ->
                             val (label,icon)=labelIcon; val active=screen==target
-                            Box(Modifier.weight(1f).height(44.dp),contentAlignment=Alignment.Center) {
-                                Box(Modifier.size(width=56.dp,height=32.dp).clip(RoundedCornerShape(16.dp)).background(if(active) Violet.copy(alpha=.14f) else Color.Transparent).clickable{screen=target},contentAlignment=Alignment.Center) {
-                                    DixlenIcon(icon,if(active) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,size=26.dp,filled=active)
+                            Box(Modifier.weight(1f).height(DesignTokens.Component.TouchTarget),contentAlignment=Alignment.Center) {
+                                Box(Modifier.size(width=DesignTokens.Component.BottomNavCapsuleWidth,height=DesignTokens.Component.BottomNavCapsuleHeight).clip(RoundedCornerShape(16.dp)).background(if(active) Violet.copy(alpha=.14f) else Color.Transparent).clickable{screen=target},contentAlignment=Alignment.Center) {
+                                    DixlenIcon(icon,if(active) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,size=DesignTokens.Component.BottomNavIcon,filled=active)
                                 }
                             }
                         }
                         val profileActive=screen is Screen.Profile && (screen as Screen.Profile).username==api.me?.username
-                        Box(Modifier.weight(1f).height(44.dp),contentAlignment=Alignment.Center) {
-                            Box(Modifier.size(width=56.dp,height=32.dp).clip(RoundedCornerShape(16.dp)).background(if(profileActive) Violet.copy(alpha=.14f) else Color.Transparent).clickable{api.me?.username?.let{screen=Screen.Profile(it)}},contentAlignment=Alignment.Center) {
+                        Box(Modifier.weight(1f).height(DesignTokens.Component.TouchTarget),contentAlignment=Alignment.Center) {
+                            Box(Modifier.size(width=DesignTokens.Component.BottomNavCapsuleWidth,height=DesignTokens.Component.BottomNavCapsuleHeight).clip(RoundedCornerShape(16.dp)).background(if(profileActive) Violet.copy(alpha=.14f) else Color.Transparent).clickable{api.me?.username?.let{screen=Screen.Profile(it)}},contentAlignment=Alignment.Center) {
                                 Avatar(api.me?.avatarUrl,api.me?.displayName?:"Me",26)
                             }
                         }

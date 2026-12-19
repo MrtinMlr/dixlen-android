@@ -18,11 +18,11 @@ import androidx.compose.ui.unit.dp
 enum class DxIcon { Home, Reels, Chat, Search, Bell, Heart, Comment, Repost, Share, Bookmark, Plus, Dots, Send, Attach, Mic, Play, Check, Back, Settings, Music, Grid, User }
 
 @Composable
-fun DixlenIcon(icon: DxIcon, tint: Color, modifier: Modifier = Modifier, size: Dp = 26.dp, filled: Boolean = false) {
+fun DixlenIcon(icon: DxIcon, tint: Color, modifier: Modifier = Modifier, size: Dp = DesignTokens.Component.Icon, filled: Boolean = false) {
     Canvas(modifier.size(size)) {
         val w = this.size.width; val h = this.size.height
         fun p(x: Float, y: Float) = Offset(w * x, h * y)
-        val stroke = Stroke(width = w * .085f, cap = StrokeCap.Round, join = StrokeJoin.Round)
+        val stroke = Stroke(width = DesignTokens.ComponentValue.IconStroke.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
         fun line(a: Offset, b: Offset, width: Float = .085f) = drawLine(tint, a, b, w * width, StrokeCap.Round)
         fun path(fill: Boolean = filled, block: Path.() -> Unit) {
             val path = Path().apply(block)
@@ -60,7 +60,7 @@ fun VerifiedBadge(size: Dp = 17.dp) {
     Canvas(Modifier.size(size)) {
         val w=size.toPx(); val path=Path()
         for (i in 0 until 24) { val a=i*Math.PI/12; val r=if(i%2==0) w*.48f else w*.40f; val x=w/2+kotlin.math.cos(a).toFloat()*r; val y=w/2+kotlin.math.sin(a).toFloat()*r; if(i==0) path.moveTo(x,y) else path.lineTo(x,y) }
-        path.close(); drawPath(path, Color(0xFF1D9BF0))
+        path.close(); drawPath(path, DesignTokens.Light.Verified)
         drawLine(Color.White, Offset(w*.30f,w*.52f), Offset(w*.45f,w*.67f), w*.11f, StrokeCap.Round)
         drawLine(Color.White, Offset(w*.45f,w*.67f), Offset(w*.72f,w*.34f), w*.11f, StrokeCap.Round)
     }

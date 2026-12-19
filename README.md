@@ -34,6 +34,15 @@ Honest limits, same as web: DM text is end-to-end encrypted; media, groups
 and channels are not. Push notifications currently poll locally; FCM comes
 with the first public release.
 
+## Shared design system
+
+Web and Android read the same design tokens. The source of truth is
+`design/tokens.json` in the Dixlen web repository; this repository vendors an
+identical snapshot in `design/`. Regenerate Compose tokens with
+`node design/generate.mjs --target=android` and verify with `--check`.
+See `design/README.md` and `design/parity-checklist.md`. Do not edit
+`DesignTokens.kt` by hand.
+
 ## Build
 
 Requirements: JDK 17, Android SDK 35.
