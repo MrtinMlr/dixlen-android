@@ -16,3 +16,16 @@ Generated outputs:
 - Android: `app/src/main/java/com/dixlen/android/DesignTokens.kt` (`DesignTokens.*`)
 
 Component layout and behaviour that cannot be expressed as a token must follow `parity-checklist.md` in both repositories. A design change is not done until both platforms match or the difference is an explicit platform convention.
+
+## Icons (web catalog, used on Android)
+
+All web icons live in one catalog so Android uses the exact web glyphs, not
+hand-drawn or Material replacements:
+
+- Catalog (open in a browser): `design/icons.html`
+- Machine-readable list: `design/icons.json` (name, web component, Android resource, paths)
+- Source of truth: web `frontend/components/icons.tsx`
+- Regenerate: `python3 design/generate-icons.py /path/to/Dixlen/frontend/components/icons.tsx`
+- Generated Android vectors: `app/src/main/res/drawable/ic_dx_*.xml`, wired in `Icons.kt`
+
+When a web icon changes, rerun the generator; never edit `ic_dx_*.xml` by hand.

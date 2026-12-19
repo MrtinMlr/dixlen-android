@@ -1,0 +1,2227 @@
+{
+ "source": "MrtinMlr/Dixlen frontend/components/icons.tsx",
+ "count": 130,
+ "icons": [
+  {
+   "name": "UserPlus",
+   "webComponent": "IconUserPlus",
+   "variant": "default",
+   "resource": "ic_dx_user_plus",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 8.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    },
+    {
+     "d": "M3.5 20c.8-3.6 3.4-5.5 6.5-5.5 1.4 0 2.7.4 3.8 1.1"
+    },
+    {
+     "d": "M18 8v6M15 11h6"
+    }
+   ]
+  },
+  {
+   "name": "Crown",
+   "webComponent": "IconCrown",
+   "variant": "default",
+   "resource": "ic_dx_crown",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.5 8 8 11l4-6 4 6 4.5-3-1.6 9H5.1L3.5 8z"
+    },
+    {
+     "d": "M5.5 20.5h13"
+    }
+   ]
+  },
+  {
+   "name": "Alert",
+   "webComponent": "IconAlert",
+   "variant": "default",
+   "resource": "ic_dx_alert",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 4.0h10.0a3.0 3.0 0 0 1 3.0 3.0v10.0a3.0 3.0 0 0 1 -3.0 3.0h-10.0a3.0 3.0 0 0 1 -3.0 -3.0v-10.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M12 8v5"
+    },
+    {
+     "d": "M10.85 16.4a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "Medal",
+   "webComponent": "IconMedal",
+   "variant": "default",
+   "resource": "ic_dx_medal",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8 3 5.6 9.2M16 3l2.4 6.2"
+    },
+    {
+     "d": "M7.0 15.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0"
+    },
+    {
+     "d": "M10.5 15.0a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "BigView",
+   "webComponent": "IconBigView",
+   "variant": "default",
+   "resource": "ic_dx_big_view",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11.0a3.0 3.0 0 0 1 3.0 3.0v11.0a3.0 3.0 0 0 1 -3.0 3.0h-11.0a3.0 3.0 0 0 1 -3.0 -3.0v-11.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M12 3.5v17M3.5 12h17"
+    }
+   ]
+  },
+  {
+   "name": "Book",
+   "webComponent": "IconBook",
+   "variant": "default",
+   "resource": "ic_dx_book",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 3.5h10.0a2.0 2.0 0 0 1 2.0 2.0v13.0a2.0 2.0 0 0 1 -2.0 2.0h-10.0a2.0 2.0 0 0 1 -2.0 -2.0v-13.0a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M8.5 3.5v17M11.5 8h5M11.5 12h5"
+    }
+   ]
+  },
+  {
+   "name": "Camera",
+   "webComponent": "IconCamera",
+   "variant": "default",
+   "resource": "ic_dx_camera",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.5 7 9.7 4.5h4.6L15.5 7"
+    },
+    {
+     "d": "M5.5 7.0h13.0a2.5 2.5 0 0 1 2.5 2.5v8.0a2.5 2.5 0 0 1 -2.5 2.5h-13.0a2.5 2.5 0 0 1 -2.5 -2.5v-8.0a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "M8.8 13.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    },
+    {
+     "d": "M16.8 10.2a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "Comment",
+   "webComponent": "IconComment",
+   "variant": "default",
+   "resource": "ic_dx_comment",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2V6z"
+    },
+    {
+     "d": "M8 8.5h8M8 12h5"
+    }
+   ]
+  },
+  {
+   "name": "AlbumPlus",
+   "webComponent": "IconAlbumPlus",
+   "variant": "default",
+   "resource": "ic_dx_album_plus",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7 3.5h11a2.5 2.5 0 0 1 2.5 2.5v11"
+    },
+    {
+     "d": "M5.5 7.0h9.0a2.0 2.0 0 0 1 2.0 2.0v9.5a2.0 2.0 0 0 1 -2.0 2.0h-9.0a2.0 2.0 0 0 1 -2.0 -2.0v-9.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M5.5 17.5 9 14l2.5 2.5 2-2 1.5 1.5"
+    },
+    {
+     "d": "M18 15v5M15.5 17.5h5"
+    }
+   ]
+  },
+  {
+   "name": "Credits",
+   "webComponent": "IconCredits",
+   "variant": "default",
+   "resource": "ic_dx_credits",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7 4h10l3.5 5L12 20 3.5 9 7 4z"
+    },
+    {
+     "d": "M3.5 9h17M8.5 4 12 9l3.5-5"
+    }
+   ]
+  },
+  {
+   "name": "Delete",
+   "webComponent": "IconDelete",
+   "variant": "default",
+   "resource": "ic_dx_delete",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.5 12.0a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"
+    },
+    {
+     "d": "m9 9 6 6m0-6-6 6"
+    }
+   ]
+  },
+  {
+   "name": "Error",
+   "webComponent": "IconError",
+   "variant": "default",
+   "resource": "ic_dx_error",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 4.0h10.0a3.0 3.0 0 0 1 3.0 3.0v10.0a3.0 3.0 0 0 1 -3.0 3.0h-10.0a3.0 3.0 0 0 1 -3.0 -3.0v-10.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "m9 9 6 6m0-6-6 6"
+    }
+   ]
+  },
+  {
+   "name": "Heart",
+   "webComponent": "IconHeart",
+   "variant": "default",
+   "resource": "ic_dx_heart",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M12 20.5C6.5 16.8 3.2 13.5 3.2 9.9 3.2 7.2 5.2 5 7.8 5c1.7 0 3.2.9 4.2 2.3C13 5.9 14.5 5 16.2 5c2.6 0 4.6 2.2 4.6 4.9 0 3.6-3.3 6.9-8.8 10.6z"
+    }
+   ]
+  },
+  {
+   "name": "Friends",
+   "webComponent": "IconFriends",
+   "variant": "default",
+   "resource": "ic_dx_friends",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.8 8.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    },
+    {
+     "d": "M3.5 20c.7-3.4 2.8-5 5.5-5s4.8 1.6 5.5 5"
+    },
+    {
+     "d": "M15.8 5.6a3.2 3.2 0 0 1 0 5.8M16.8 15.3c2 .6 3.3 2.1 3.7 4.7"
+    }
+   ]
+  },
+  {
+   "name": "GIF",
+   "webComponent": "IconGIF",
+   "variant": "default",
+   "resource": "ic_dx_gif",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.0 5.0h12.0a3.0 3.0 0 0 1 3.0 3.0v8.0a3.0 3.0 0 0 1 -3.0 3.0h-12.0a3.0 3.0 0 0 1 -3.0 -3.0v-8.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M8.6 10.2a1.9 1.9 0 1 0 .4 2.4H7.6M11 9v6M13.8 15V9h2.6M13.8 12h2",
+     "fill": "none",
+     "strokeWidth": 1.1
+    }
+   ]
+  },
+  {
+   "name": "Gallery",
+   "webComponent": "IconGallery",
+   "variant": "default",
+   "resource": "ic_dx_gallery",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7 3.5h11a2.5 2.5 0 0 1 2.5 2.5v11"
+    },
+    {
+     "d": "M5.5 7.0h9.5a2.0 2.0 0 0 1 2.0 2.0v9.5a2.0 2.0 0 0 1 -2.0 2.0h-9.5a2.0 2.0 0 0 1 -2.0 -2.0v-9.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M6.7 11.0a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+    },
+    {
+     "d": "m5 18 3.5-3.5 2.5 2.5 2-2 2.5 3"
+    }
+   ]
+  },
+  {
+   "name": "Users",
+   "webComponent": "IconUsers",
+   "variant": "default",
+   "resource": "ic_dx_users",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.6 8.0a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    },
+    {
+     "d": "M5.5 20c.8-3.6 3.4-5.4 6.5-5.4s5.7 1.8 6.5 5.4"
+    },
+    {
+     "d": "M6.2 5.4A3.4 3.4 0 0 0 6.2 11M17.8 5.4a3.4 3.4 0 0 1 0 5.6"
+    }
+   ]
+  },
+  {
+   "name": "Headphones",
+   "webComponent": "IconHeadphones",
+   "variant": "default",
+   "resource": "ic_dx_headphones",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 15v-3a8 8 0 0 1 16 0v3"
+    },
+    {
+     "d": "M5.0 14.0h0.0a2.0 2.0 0 0 1 2.0 2.0v2.5a2.0 2.0 0 0 1 -2.0 2.0h-0.0a2.0 2.0 0 0 1 -2.0 -2.0v-2.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M19.0 14.0h0.0a2.0 2.0 0 0 1 2.0 2.0v2.5a2.0 2.0 0 0 1 -2.0 2.0h-0.0a2.0 2.0 0 0 1 -2.0 -2.0v-2.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    }
+   ]
+  },
+  {
+   "name": "Info",
+   "webComponent": "IconInfo",
+   "variant": "default",
+   "resource": "ic_dx_info",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 4.0h10.0a3.0 3.0 0 0 1 3.0 3.0v10.0a3.0 3.0 0 0 1 -3.0 3.0h-10.0a3.0 3.0 0 0 1 -3.0 -3.0v-10.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M12 11v5"
+    },
+    {
+     "d": "M10.85 8.0a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "JoinGroup",
+   "webComponent": "IconJoinGroup",
+   "variant": "default",
+   "resource": "ic_dx_join_group",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.6 8.0a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    },
+    {
+     "d": "M3.5 20c.8-3.6 3.4-5.4 6.5-5.4 1.5 0 2.9.4 4 1.2"
+    },
+    {
+     "d": "M18 14.5v6M15 17.5h6"
+    }
+   ]
+  },
+  {
+   "name": "KickBan",
+   "webComponent": "IconKickBan",
+   "variant": "default",
+   "resource": "ic_dx_kick_ban",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.5 12.0a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"
+    },
+    {
+     "d": "M6 6l12 12"
+    }
+   ]
+  },
+  {
+   "name": "LeaveGroup",
+   "webComponent": "IconLeaveGroup",
+   "variant": "default",
+   "resource": "ic_dx_leave_group",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.6 8.0a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    },
+    {
+     "d": "M3.5 20c.8-3.6 3.4-5.4 6.5-5.4 1.5 0 2.9.4 4 1.2"
+    },
+    {
+     "d": "M15 17.5h6"
+    }
+   ]
+  },
+  {
+   "name": "Link",
+   "webComponent": "IconLink",
+   "variant": "default",
+   "resource": "ic_dx_link",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.5"
+    },
+    {
+     "d": "M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.5"
+    }
+   ]
+  },
+  {
+   "name": "ListView",
+   "webComponent": "IconListView",
+   "variant": "default",
+   "resource": "ic_dx_list_view",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11.0a3.0 3.0 0 0 1 3.0 3.0v11.0a3.0 3.0 0 0 1 -3.0 3.0h-11.0a3.0 3.0 0 0 1 -3.0 -3.0v-11.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M9 3.5v17M9 9h11.5M9 15h11.5"
+    }
+   ]
+  },
+  {
+   "name": "Login",
+   "webComponent": "IconLogin",
+   "variant": "default",
+   "resource": "ic_dx_login",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M14 4h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5"
+    },
+    {
+     "d": "m10 8 4 4-4 4M14 12H3.5"
+    }
+   ]
+  },
+  {
+   "name": "ManageGroup",
+   "webComponent": "IconManageGroup",
+   "variant": "default",
+   "resource": "ic_dx_manage_group",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 7h4M13 7h7M4 12h9M18 12h2M4 17h2M11 17h9"
+    },
+    {
+     "d": "M8.5 7.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0"
+    },
+    {
+     "d": "M13.5 12.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0"
+    },
+    {
+     "d": "M6.5 17.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0"
+    }
+   ]
+  },
+  {
+   "name": "Members",
+   "webComponent": "IconMembers",
+   "variant": "default",
+   "resource": "ic_dx_members",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.4 8.0a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0"
+    },
+    {
+     "d": "M5 20.5c.9-3.9 3.7-5.8 7-5.8s6.1 1.9 7 5.8"
+    }
+   ]
+  },
+  {
+   "name": "Message",
+   "webComponent": "IconMessage",
+   "variant": "default",
+   "resource": "ic_dx_message",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8 4h9a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-4 3.5V16H8a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"
+    },
+    {
+     "d": "M8.5 8.5h7M8.5 12h4.5"
+    }
+   ]
+  },
+  {
+   "name": "ModShield",
+   "webComponent": "IconModShield",
+   "variant": "default",
+   "resource": "ic_dx_mod_shield",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M12 3.5 5 6v5.5c0 4.4 2.9 7.4 7 9 4.1-1.6 7-4.6 7-9V6l-7-2.5z"
+    },
+    {
+     "d": "m9 11.8 2.2 2.2 4-4.4"
+    }
+   ]
+  },
+  {
+   "name": "Home",
+   "webComponent": "IconHome",
+   "variant": "default",
+   "resource": "ic_dx_home",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 10.5 12 3.5l8 7"
+    },
+    {
+     "d": "M6 9.5V20h4.5v-5.5h3V20H18V9.5"
+    }
+   ]
+  },
+  {
+   "name": "Bell",
+   "webComponent": "IconBell",
+   "variant": "default",
+   "resource": "ic_dx_bell",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6 16.5v-5a6 6 0 0 1 12 0v5l1.5 3h-15L6 16.5z"
+    },
+    {
+     "d": "M10 20.5a2.2 2.2 0 0 0 4 0"
+    }
+   ]
+  },
+  {
+   "name": "Photos",
+   "webComponent": "IconPhotos",
+   "variant": "default",
+   "resource": "ic_dx_photos",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.0 4.5h12.0a2.5 2.5 0 0 1 2.5 2.5v10.0a2.5 2.5 0 0 1 -2.5 2.5h-12.0a2.5 2.5 0 0 1 -2.5 -2.5v-10.0a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "M7.0 9.5a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+    },
+    {
+     "d": "m5 17.5 4-4 3 3 3-3 4 4"
+    }
+   ]
+  },
+  {
+   "name": "Pin",
+   "webComponent": "IconPin",
+   "variant": "default",
+   "resource": "ic_dx_pin",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M12 20.5S5.5 15.6 5.5 10a6.5 6.5 0 0 1 13 0c0 5.6-6.5 10.5-6.5 10.5z"
+    },
+    {
+     "d": "M9.6 10.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+    }
+   ]
+  },
+  {
+   "name": "Pinned",
+   "webComponent": "IconPinned",
+   "variant": "default",
+   "resource": "ic_dx_pinned",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11V20.5L12 16.3l-5.5 4.2V3.5z"
+    }
+   ]
+  },
+  {
+   "name": "Thumbtack",
+   "webComponent": "IconThumbtack",
+   "variant": "default",
+   "resource": "ic_dx_thumbtack",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M9 4h6l-.8 5.2 3.3 3.3H6.5l3.3-3.3L9 4z"
+    },
+    {
+     "d": "M12 12.5V21"
+    }
+   ]
+  },
+  {
+   "name": "Poll",
+   "webComponent": "IconPoll",
+   "variant": "default",
+   "resource": "ic_dx_poll",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.5 20V11M12 20V4.5M18.5 20v-7"
+    },
+    {
+     "d": "M3.5 20.5h17"
+    }
+   ]
+  },
+  {
+   "name": "Lock",
+   "webComponent": "IconLock",
+   "variant": "default",
+   "resource": "ic_dx_lock",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 10.5h10.0a2.0 2.0 0 0 1 2.0 2.0v5.5a2.0 2.0 0 0 1 -2.0 2.0h-10.0a2.0 2.0 0 0 1 -2.0 -2.0v-5.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M8 10.5V8a4 4 0 0 1 8 0v2.5"
+    },
+    {
+     "d": "M12 14.5v2"
+    },
+    {
+     "d": "M11.0 13.8a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "User",
+   "webComponent": "IconUser",
+   "variant": "default",
+   "resource": "ic_dx_user",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.5 12.0a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"
+    },
+    {
+     "d": "M9.4 10.0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "M6.9 18.1c1-2.3 2.8-3.5 5.1-3.5s4.1 1.2 5.1 3.5"
+    }
+   ]
+  },
+  {
+   "name": "Globe",
+   "webComponent": "IconGlobe",
+   "variant": "default",
+   "resource": "ic_dx_globe",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.5 12.0a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"
+    },
+    {
+     "d": "M3.5 12h17M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5s1.2-6.2 3.6-8.5z"
+    }
+   ]
+  },
+  {
+   "name": "List",
+   "webComponent": "IconList",
+   "variant": "default",
+   "resource": "ic_dx_list",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8L12 3.8z"
+    }
+   ]
+  },
+  {
+   "name": "Rank",
+   "webComponent": "IconRank",
+   "variant": "default",
+   "resource": "ic_dx_rank",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "m12 3.5 8.5 4.3L12 12.1 3.5 7.8 12 3.5z"
+    },
+    {
+     "d": "m3.8 12.3 8.2 4.1 8.2-4.1M3.8 16.3l8.2 4.1 8.2-4.1"
+    }
+   ]
+  },
+  {
+   "name": "RemoveFriend",
+   "webComponent": "IconRemoveFriend",
+   "variant": "default",
+   "resource": "ic_dx_remove_friend",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 8.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    },
+    {
+     "d": "M3.5 20c.8-3.6 3.4-5.5 6.5-5.5 1.4 0 2.7.4 3.8 1.1"
+    },
+    {
+     "d": "M15 11h6"
+    }
+   ]
+  },
+  {
+   "name": "RemoveUser",
+   "webComponent": "IconRemoveUser",
+   "variant": "default",
+   "resource": "ic_dx_remove_user",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 4.0h10.0a3.0 3.0 0 0 1 3.0 3.0v10.0a3.0 3.0 0 0 1 -3.0 3.0h-10.0a3.0 3.0 0 0 1 -3.0 -3.0v-10.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "m8.5 8.5 7 7m0-7-7 7"
+    }
+   ]
+  },
+  {
+   "name": "Return",
+   "webComponent": "IconReturn",
+   "variant": "default",
+   "resource": "ic_dx_return",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.5 5.5 4 10l4.5 4.5"
+    },
+    {
+     "d": "M4 10h8.5a5.5 5.5 0 0 1 0 11h-2.5"
+    }
+   ]
+  },
+  {
+   "name": "Search",
+   "webComponent": "IconSearch",
+   "variant": "default",
+   "resource": "ic_dx_search",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4.5 11.0a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0"
+    },
+    {
+     "d": "m15.8 15.8 4.7 4.7"
+    }
+   ]
+  },
+  {
+   "name": "Mute",
+   "webComponent": "IconMute",
+   "variant": "default",
+   "resource": "ic_dx_mute",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 9.5v5h3.5L12 19V5L7.5 9.5H4z",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "m15.5 9.5 5 5m0-5-5 5"
+    }
+   ]
+  },
+  {
+   "name": "SendInvites",
+   "webComponent": "IconSendInvites",
+   "variant": "default",
+   "resource": "ic_dx_send_invites",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.0 5.5h13.0a2.0 2.0 0 0 1 2.0 2.0v9.0a2.0 2.0 0 0 1 -2.0 2.0h-13.0a2.0 2.0 0 0 1 -2.0 -2.0v-9.0a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "m3.5 7 8 6 8-6"
+    },
+    {
+     "d": "M18.5 15.5v5M16 18h5"
+    }
+   ]
+  },
+  {
+   "name": "Send",
+   "webComponent": "IconSend",
+   "variant": "default",
+   "resource": "ic_dx_send",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M21 3.5 3.8 10.4l6.9 2.6 2.6 6.9L21 3.5z"
+    },
+    {
+     "d": "M21 3.5 10.7 13"
+    }
+   ]
+  },
+  {
+   "name": "Settings",
+   "webComponent": "IconSettings",
+   "variant": "default",
+   "resource": "ic_dx_settings",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.8 12.0a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    },
+    {
+     "d": "M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2.1 2.1M15.9 15.9 18 18M18 6l-2.1 2.1M8.1 15.9 6 18"
+    }
+   ]
+  },
+  {
+   "name": "Share",
+   "webComponent": "IconShare",
+   "variant": "default",
+   "resource": "ic_dx_share",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.4 12.0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "M14.9 5.5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "M14.9 18.5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "m8.4 10.8 6.7-4M8.4 13.2l6.7 4"
+    }
+   ]
+  },
+  {
+   "name": "SmallView",
+   "webComponent": "IconSmallView",
+   "variant": "default",
+   "resource": "ic_dx_small_view",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11.0a3.0 3.0 0 0 1 3.0 3.0v11.0a3.0 3.0 0 0 1 -3.0 3.0h-11.0a3.0 3.0 0 0 1 -3.0 -3.0v-11.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"
+    }
+   ]
+  },
+  {
+   "name": "Success",
+   "webComponent": "IconSuccess",
+   "variant": "default",
+   "resource": "ic_dx_success",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.0 4.0h10.0a3.0 3.0 0 0 1 3.0 3.0v10.0a3.0 3.0 0 0 1 -3.0 3.0h-10.0a3.0 3.0 0 0 1 -3.0 -3.0v-10.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "m8 12.5 2.8 2.8L16.5 9"
+    }
+   ]
+  },
+  {
+   "name": "ThumbsUp",
+   "webComponent": "IconThumbsUp",
+   "variant": "default",
+   "resource": "ic_dx_thumbs_up",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7 11.5h3.2l1.6-6.2c1.9.2 3.2 1.6 3.2 3.4l-.4 2.8h4.9c1 0 1.7.9 1.5 1.9l-1.1 5.4a2 2 0 0 1-2 1.7H7"
+    },
+    {
+     "d": "M3.5 11.5H7v9H3.5z"
+    }
+   ]
+  },
+  {
+   "name": "Timeline",
+   "webComponent": "IconTimeline",
+   "variant": "default",
+   "resource": "ic_dx_timeline",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6 3.5v17"
+    },
+    {
+     "d": "M4.4 7.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M4.4 12.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M4.4 17.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M10.5 7H20M10.5 12h7M10.5 17H20"
+    }
+   ]
+  },
+  {
+   "name": "Grid",
+   "webComponent": "IconGrid",
+   "variant": "default",
+   "resource": "ic_dx_grid",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.3 3.5h3.4a1.8 1.8 0 0 1 1.8 1.8v3.4a1.8 1.8 0 0 1 -1.8 1.8h-3.4a1.8 1.8 0 0 1 -1.8 -1.8v-3.4a1.8 1.8 0 0 1 1.8 -1.8z"
+    },
+    {
+     "d": "M15.3 3.5h3.4a1.8 1.8 0 0 1 1.8 1.8v3.4a1.8 1.8 0 0 1 -1.8 1.8h-3.4a1.8 1.8 0 0 1 -1.8 -1.8v-3.4a1.8 1.8 0 0 1 1.8 -1.8z"
+    },
+    {
+     "d": "M5.3 13.5h3.4a1.8 1.8 0 0 1 1.8 1.8v3.4a1.8 1.8 0 0 1 -1.8 1.8h-3.4a1.8 1.8 0 0 1 -1.8 -1.8v-3.4a1.8 1.8 0 0 1 1.8 -1.8z"
+    },
+    {
+     "d": "M15.3 13.5h3.4a1.8 1.8 0 0 1 1.8 1.8v3.4a1.8 1.8 0 0 1 -1.8 1.8h-3.4a1.8 1.8 0 0 1 -1.8 -1.8v-3.4a1.8 1.8 0 0 1 1.8 -1.8z"
+    }
+   ]
+  },
+  {
+   "name": "Trophy",
+   "webComponent": "IconTrophy",
+   "variant": "default",
+   "resource": "ic_dx_trophy",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7 4h10v5a5 5 0 0 1-10 0V4z"
+    },
+    {
+     "d": "M7 5.5H5.2a2.4 2.4 0 0 0 2.5 3.9M17 5.5h1.8a2.4 2.4 0 0 1-2.5 3.9"
+    },
+    {
+     "d": "M12 14v3.5M8.5 20.5h7M10 17.5h4l.7 3H9.3l.7-3z"
+    }
+   ]
+  },
+  {
+   "name": "Film",
+   "webComponent": "IconFilm",
+   "variant": "default",
+   "resource": "ic_dx_film",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11.0a2.5 2.5 0 0 1 2.5 2.5v12.0a2.5 2.5 0 0 1 -2.5 2.5h-11.0a2.5 2.5 0 0 1 -2.5 -2.5v-12.0a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "M8 3.5v17M16 3.5v17M4 8h4M4 16h4M16 8h4M16 16h4"
+    }
+   ]
+  },
+  {
+   "name": "Verified",
+   "webComponent": "IconVerified",
+   "variant": "default",
+   "resource": "ic_dx_verified",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.0 12.0a9.0 9.0 0 1 0 18.0 0a9.0 9.0 0 1 0 -18.0 0",
+     "fill": "#1ABCFF"
+    },
+    {
+     "d": "m7.8 12.4 2.8 2.8 5.6-6.4",
+     "fill": "none",
+     "stroke": "#fff",
+     "strokeWidth": 2.2
+    }
+   ]
+  },
+  {
+   "name": "Flame",
+   "webComponent": "IconFlame",
+   "variant": "default",
+   "resource": "ic_dx_flame",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M12 21.5c-4.7 0-7.5-3.3-7.5-7.4 0-3.2 2.1-5.9 4-8.1.6-.7 1.3-1.7 1.5-2.9.9 1.2 1.3 2.5 1.4 3.7.5-1 1.5-2 2.5-2.3-.2 1.6.3 3.1 1.3 4.2 1.8 2 3.3 4.1 3.3 6.8 0 4.1-2.8 6-6.5 6z"
+    }
+   ]
+  },
+  {
+   "name": "Monitor",
+   "webComponent": "IconMonitor",
+   "variant": "default",
+   "resource": "ic_dx_monitor",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.5 4.5h13.0a2.0 2.0 0 0 1 2.0 2.0v7.5a2.0 2.0 0 0 1 -2.0 2.0h-13.0a2.0 2.0 0 0 1 -2.0 -2.0v-7.5a2.0 2.0 0 0 1 2.0 -2.0z"
+    },
+    {
+     "d": "M9 20.5h6M12 16v4.5"
+    }
+   ]
+  },
+  {
+   "name": "Sun",
+   "webComponent": "IconSun",
+   "variant": "default",
+   "resource": "ic_dx_sun",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M7.8 12.0a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"
+    },
+    {
+     "d": "M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"
+    }
+   ]
+  },
+  {
+   "name": "Moon",
+   "webComponent": "IconMoon",
+   "variant": "default",
+   "resource": "ic_dx_moon",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M20 14A8.6 8.6 0 1 1 10 4a6.9 6.9 0 0 0 10 10z"
+    }
+   ]
+  },
+  {
+   "name": "Hashtag",
+   "webComponent": "IconHashtag",
+   "variant": "default",
+   "resource": "ic_dx_hashtag",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M9.8 4 7.4 20M16.6 4l-2.4 16M4.5 9.3h15.5M4 14.7h15.5"
+    }
+   ]
+  },
+  {
+   "name": "Dots",
+   "webComponent": "IconDots",
+   "variant": "default",
+   "resource": "ic_dx_dots",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M3.4 12.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    },
+    {
+     "d": "M10.4 12.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    },
+    {
+     "d": "M17.4 12.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    }
+   ]
+  },
+  {
+   "name": "Logout",
+   "webComponent": "IconLogout",
+   "variant": "default",
+   "resource": "ic_dx_logout",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5"
+    },
+    {
+     "d": "m14 8 4 4-4 4M18 12H8"
+    }
+   ]
+  },
+  {
+   "name": "Check",
+   "webComponent": "IconCheck",
+   "variant": "default",
+   "resource": "ic_dx_check",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "m4.5 12.5 5 5 10-11"
+    }
+   ]
+  },
+  {
+   "name": "X",
+   "webComponent": "IconX",
+   "variant": "default",
+   "resource": "ic_dx_x",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6 6l12 12M18 6 6 18"
+    }
+   ]
+  },
+  {
+   "name": "Plus",
+   "webComponent": "IconPlus",
+   "variant": "default",
+   "resource": "ic_dx_plus",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M12 5v14M5 12h14"
+    }
+   ]
+  },
+  {
+   "name": "Image",
+   "webComponent": "IconImage",
+   "variant": "default",
+   "resource": "ic_dx_image",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.0 4.5h12.0a2.5 2.5 0 0 1 2.5 2.5v10.0a2.5 2.5 0 0 1 -2.5 2.5h-12.0a2.5 2.5 0 0 1 -2.5 -2.5v-10.0a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "M7.300000000000001 9.8a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+    },
+    {
+     "d": "m5 17.5 4.2-4.2 3 3 3.3-3.3 3.5 3.5"
+    }
+   ]
+  },
+  {
+   "name": "Chat",
+   "webComponent": "IconChat",
+   "variant": "default",
+   "resource": "ic_dx_chat",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.2-4.4A8.5 8.5 0 1 1 20.5 12z"
+    },
+    {
+     "d": "M7.45 12.0a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M10.95 12.0a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M14.45 12.0a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "Forum",
+   "webComponent": "IconForum",
+   "variant": "default",
+   "resource": "ic_dx_forum",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M20.5 11.5a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.2-4.4A8.5 8.5 0 1 1 20.5 11.5z"
+    },
+    {
+     "d": "M8 9.5h8M8 13h5"
+    }
+   ]
+  },
+  {
+   "name": "Music",
+   "webComponent": "IconMusic",
+   "variant": "default",
+   "resource": "ic_dx_music",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M9.5 18V6l10-2v11.5"
+    },
+    {
+     "d": "M4.1 18.0a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0"
+    },
+    {
+     "d": "M14.100000000000001 15.5a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0"
+    }
+   ]
+  },
+  {
+   "name": "Cooking",
+   "webComponent": "IconCooking",
+   "variant": "default",
+   "resource": "ic_dx_cooking",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 12.5h16v1.8a5.2 5.2 0 0 1-5.2 5.2H9.2A5.2 5.2 0 0 1 4 14.3v-1.8z"
+    },
+    {
+     "d": "M6 12.5V7a6 6 0 0 1 12 0v5.5"
+    },
+    {
+     "d": "M8.2 9.6a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M13.8 9.6a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "Wrench",
+   "webComponent": "IconWrench",
+   "variant": "default",
+   "resource": "ic_dx_wrench",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M14.8 6.2a4.2 4.2 0 0 0-5.5 5.5L3.7 17.3a2.1 2.1 0 0 0 3 3l5.6-5.6a4.2 4.2 0 0 0 5.5-5.5L14.6 12l-2.8-2.8 3-3z"
+    }
+   ]
+  },
+  {
+   "name": "Cart",
+   "webComponent": "IconCart",
+   "variant": "default",
+   "resource": "ic_dx_cart",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4.5 8h15l-1.1 10.7a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8L4.5 8z"
+    },
+    {
+     "d": "M8.5 10.5V6.8a3.5 3.5 0 0 1 7 0v3.7"
+    }
+   ]
+  },
+  {
+   "name": "Calendar",
+   "webComponent": "IconCalendar",
+   "variant": "default",
+   "resource": "ic_dx_calendar",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.0 5.0h12.0a2.5 2.5 0 0 1 2.5 2.5v10.5a2.5 2.5 0 0 1 -2.5 2.5h-12.0a2.5 2.5 0 0 1 -2.5 -2.5v-10.5a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "M8 3v4M16 3v4M3.5 10h17"
+    }
+   ]
+  },
+  {
+   "name": "Pen",
+   "webComponent": "IconPen",
+   "variant": "default",
+   "resource": "ic_dx_pen",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "m16.8 4.2 3 3L8.5 18.5 4 20l1.5-4.5L16.8 4.2z"
+    },
+    {
+     "d": "m14.3 6.7 3 3"
+    }
+   ]
+  },
+  {
+   "name": "Edit",
+   "webComponent": "IconEdit",
+   "variant": "default",
+   "resource": "ic_dx_edit",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4.5 19.5h4L20 8a2.1 2.1 0 0 0-3-3L5.5 16.5v3z"
+    },
+    {
+     "d": "m14.5 6.5 3 3"
+    }
+   ]
+  },
+  {
+   "name": "UserCheck",
+   "webComponent": "IconUserCheck",
+   "variant": "default",
+   "resource": "ic_dx_user_check",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M6.4 8.0a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0"
+    },
+    {
+     "d": "M3.5 20.5c.9-3.9 3.5-5.8 6.5-5.8 1.4 0 2.7.4 3.8 1.1"
+    },
+    {
+     "d": "m15.3 13.3 2 2 3.4-4"
+    }
+   ]
+  },
+  {
+   "name": "IgHomeFilled",
+   "webComponent": "IconIgHome",
+   "variant": "filled",
+   "resource": "ic_dx_ig_home_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M12 3 3.4 10.4c-.35.3-.4.85-.1 1.2.3.35.85.4 1.2.1L5.5 10.8V20a1 1 0 0 0 1 1h3.7v-6h3.6v6h3.7a1 1 0 0 0 1-1v-9.2l1 .7c.35.3.9.25 1.2-.1.3-.35.25-.9-.1-1.2L12 3z"
+    }
+   ]
+  },
+  {
+   "name": "IgHome",
+   "webComponent": "IconIgHome",
+   "variant": "default",
+   "resource": "ic_dx_ig_home",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.8 10.6 12 3.5l8.2 7.1"
+    },
+    {
+     "d": "M5.8 9.6V20a1 1 0 0 0 1 1h3.4v-5.8h3.6V21h3.4a1 1 0 0 0 1-1V9.6"
+    }
+   ]
+  },
+  {
+   "name": "IgSearchFilled",
+   "webComponent": "IconIgSearch",
+   "variant": "filled",
+   "resource": "ic_dx_ig_search_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M3.8000000000000007 10.8a7.0 7.0 0 1 0 14.0 0a7.0 7.0 0 1 0 -14.0 0"
+    },
+    {
+     "d": "m15.9 15.9 4.9 4.9",
+     "stroke": "currentColor",
+     "strokeWidth": 2.6
+    }
+   ]
+  },
+  {
+   "name": "IgSearch",
+   "webComponent": "IconIgSearch",
+   "variant": "default",
+   "resource": "ic_dx_ig_search",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M4.2 11.0a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0"
+    },
+    {
+     "d": "m16 16 4.7 4.7"
+    }
+   ]
+  },
+  {
+   "name": "IgChatFilled",
+   "webComponent": "IconIgChat",
+   "variant": "filled",
+   "resource": "ic_dx_ig_chat_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M21.2 3.1 3.7 10c-.85.35-1 1.45-.3 2.05l6.4 4.2 4.2 6.4c.6.7 1.7.55 2.05-.3l6.9-17.5c.3-.85-.3-1.65-1.15-1.85-.2-.05-.4-.05-.6.1z"
+    }
+   ]
+  },
+  {
+   "name": "IgChat",
+   "webComponent": "IconIgChat",
+   "variant": "default",
+   "resource": "ic_dx_ig_chat",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M21.2 3.2 3.8 10.1l6.9 2.7 2.7 6.9 7.8-16.5z"
+    },
+    {
+     "d": "M21.2 3.2 10.7 12.8"
+    }
+   ]
+  },
+  {
+   "name": "IgBookmarkFilled",
+   "webComponent": "IconIgBookmark",
+   "variant": "filled",
+   "resource": "ic_dx_ig_bookmark_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M6.5 3.5h11a1 1 0 0 1 1 1V20.8a.75.75 0 0 1-1.2.6L12 17.4l-5.3 4a.75.75 0 0 1-1.2-.6V4.5a1 1 0 0 1 1-1z"
+    }
+   ]
+  },
+  {
+   "name": "IgBookmark",
+   "webComponent": "IconIgBookmark",
+   "variant": "default",
+   "resource": "ic_dx_ig_bookmark",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M6.8 3.8h10.4v16.9L12 16.8l-5.2 3.9V3.8z"
+    }
+   ]
+  },
+  {
+   "name": "ReelsFilled",
+   "webComponent": "IconReels",
+   "variant": "filled",
+   "resource": "ic_dx_reels_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M7.2 3.2h9.6a4 4 0 0 1 4 4v9.6a4 4 0 0 1-4 4H7.2a4 4 0 0 1-4-4V7.2a4 4 0 0 1 4-4zm3.1 5.5 5.2 3.3-5.2 3.3V8.7z",
+     "fillRule": "evenodd"
+    }
+   ]
+  },
+  {
+   "name": "Reels",
+   "webComponent": "IconReels",
+   "variant": "default",
+   "resource": "ic_dx_reels",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M8.2 3.8h7.599999999999998a4.4 4.4 0 0 1 4.4 4.4v7.599999999999998a4.4 4.4 0 0 1 -4.4 4.4h-7.599999999999998a4.4 4.4 0 0 1 -4.4 -4.4v-7.599999999999998a4.4 4.4 0 0 1 4.4 -4.4z"
+    },
+    {
+     "d": "m10.5 8.9 4.6 3.1-4.6 3.1V8.9z",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "IgHeartFilled",
+   "webComponent": "IconIgHeart",
+   "variant": "filled",
+   "resource": "ic_dx_ig_heart_filled",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "d"
+    }
+   ]
+  },
+  {
+   "name": "IgHeart",
+   "webComponent": "IconIgHeart",
+   "variant": "default",
+   "resource": "ic_dx_ig_heart",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "d"
+    }
+   ]
+  },
+  {
+   "name": "Volume",
+   "webComponent": "IconVolume",
+   "variant": "default",
+   "resource": "ic_dx_volume",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M4.2 9.5v5h3.3L12 19V5L7.5 9.5H4.2z",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M15.5 9.3a3.9 3.9 0 0 1 0 5.4"
+    },
+    {
+     "d": "M18 6.9a7.3 7.3 0 0 1 0 10.2"
+    }
+   ]
+  },
+  {
+   "name": "VolumeMuted",
+   "webComponent": "IconVolume",
+   "variant": "muted",
+   "resource": "ic_dx_volume_muted",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M4.2 9.5v5h3.3L12 19V5L7.5 9.5H4.2z",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "m15.5 9.5 5 5m0-5-5 5"
+    }
+   ]
+  },
+  {
+   "name": "IgCreate",
+   "webComponent": "IconIgCreate",
+   "variant": "default",
+   "resource": "ic_dx_ig_create",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M8.6 3.8h6.799999999999999a4.8 4.8 0 0 1 4.8 4.8v6.799999999999999a4.8 4.8 0 0 1 -4.8 4.8h-6.799999999999999a4.8 4.8 0 0 1 -4.8 -4.8v-6.799999999999999a4.8 4.8 0 0 1 4.8 -4.8z"
+    },
+    {
+     "d": "M12 8.5v7M8.5 12h7"
+    }
+   ]
+  },
+  {
+   "name": "IgPlay",
+   "webComponent": "IconIgPlay",
+   "variant": "default",
+   "resource": "ic_dx_ig_play",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M8.2 5.8v12.4L18.8 12 8.2 5.8z"
+    }
+   ]
+  },
+  {
+   "name": "IgEye",
+   "webComponent": "IconIgEye",
+   "variant": "default",
+   "resource": "ic_dx_ig_eye",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M2.8 12S6.2 5.8 12 5.8 21.2 12 21.2 12 17.8 18.2 12 18.2 2.8 12 2.8 12z"
+    },
+    {
+     "d": "M9.3 12.0a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0"
+    }
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "webComponent": "IconSparkle",
+   "variant": "default",
+   "resource": "ic_dx_sparkle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 0,
+   "elements": [
+    {
+     "d": "M12 3.2 13.8 10 20.6 11.8l-6.8 1.8L12 20.4l-1.8-6.8L3.4 11.8 10.2 10 12 3.2z"
+    }
+   ]
+  },
+  {
+   "name": "IgComment",
+   "webComponent": "IconIgComment",
+   "variant": "default",
+   "resource": "ic_dx_ig_comment",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M20.5 11.5a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.2-4.4A8.5 8.5 0 1 1 20.5 11.5z"
+    }
+   ]
+  },
+  {
+   "name": "IgRepost",
+   "webComponent": "IconIgRepost",
+   "variant": "default",
+   "resource": "ic_dx_ig_repost",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M7.2 7h9.6l-2.8-2.8"
+    },
+    {
+     "d": "M16.8 17H7.2l2.8 2.8"
+    },
+    {
+     "d": "M16.8 7v3M7.2 17v-3"
+    }
+   ]
+  },
+  {
+   "name": "IgMoreLines",
+   "webComponent": "IconIgMoreLines",
+   "variant": "default",
+   "resource": "ic_dx_ig_more_lines",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M4.5 9.2h15"
+    },
+    {
+     "d": "M4.5 14.8h15"
+    }
+   ]
+  },
+  {
+   "name": "ChevronDown",
+   "webComponent": "IconChevronDown",
+   "variant": "default",
+   "resource": "ic_dx_chevron_down",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "m5.5 9.2 6.5 6.5 6.5-6.5"
+    }
+   ]
+  },
+  {
+   "name": "PlayCircle",
+   "webComponent": "IconPlayCircle",
+   "variant": "default",
+   "resource": "ic_dx_play_circle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "m10.3 8.9 4.6 3.1-4.6 3.1V8.9z",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "InfoCircle",
+   "webComponent": "IconInfoCircle",
+   "variant": "default",
+   "resource": "ic_dx_info_circle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "M12 11.2v4.8"
+    },
+    {
+     "d": "M10.95 8.1a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "CheckCircle",
+   "webComponent": "IconCheckCircle",
+   "variant": "default",
+   "resource": "ic_dx_check_circle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "m8.6 12.4 2.4 2.4 4.4-5"
+    }
+   ]
+  },
+  {
+   "name": "XCircle",
+   "webComponent": "IconXCircle",
+   "variant": "default",
+   "resource": "ic_dx_x_circle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "m9.6 9.6 4.8 4.8m0-4.8-4.8 4.8"
+    }
+   ]
+  },
+  {
+   "name": "Report",
+   "webComponent": "IconReport",
+   "variant": "default",
+   "resource": "ic_dx_report",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M5.5 20.5v-16a1 1 0 0 1 1.4-.9L12 6l5.1-2.4a1 1 0 0 1 1.4.9v8.7a1 1 0 0 1-1.4.9L12 12l-5.1 2.4"
+    },
+    {
+     "d": "M12 8.3v3.2"
+    },
+    {
+     "d": "M10.95 14.4a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "StoryPlus",
+   "webComponent": "IconStoryPlus",
+   "variant": "default",
+   "resource": "ic_dx_story_plus",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M12.00 3.70A8.3 8.3 0 0 1 15.31 4.39M17.78 6.05A8.3 8.3 0 0 1 19.68 8.84M20.30 11.76A8.3 8.3 0 0 1 19.70 15.09M18.12 17.61A8.3 8.3 0 0 1 15.37 19.58M12.47 20.29A8.3 8.3 0 0 1 9.14 19.79M6.57 18.27A8.3 8.3 0 0 1 4.52 15.59M3.73 12.71A8.3 8.3 0 0 1 4.13 9.36M5.57 6.75A8.3 8.3 0 0 1 8.20 4.62M11.05 3.75A8.3 8.3 0 0 1 12.00 3.70"
+    },
+    {
+     "d": "M12 8.6v6.8M8.6 12h6.8"
+    }
+   ]
+  },
+  {
+   "name": "WhatsApp",
+   "webComponent": "IconWhatsApp",
+   "variant": "default",
+   "resource": "ic_dx_whats_app",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M19.8 11.8a7.9 7.9 0 0 1-11.5 7L4.2 20l1.2-4A7.9 7.9 0 1 1 19.8 11.8z"
+    },
+    {
+     "d": "M9.3 8.7c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.7 1.8c.1.2 0 .4-.1.6l-.6.7a6.3 6.3 0 0 0 2.8 2.8l.7-.6c.2-.2.4-.2.6-.1l1.8.7c.5.2.5.4.5.6v.6c0 .3 0 .6-.5.8-2.8 1.1-8.4-4.5-7.3-7.3.2-.5.5-.5.8-.5",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "ShareNodes",
+   "webComponent": "IconShareNodes",
+   "variant": "default",
+   "resource": "ic_dx_share_nodes",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.4 12.0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "M14.9 5.5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "M14.9 18.5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+    },
+    {
+     "d": "m8.4 10.8 6.7-4M8.4 13.2l6.7 4"
+    }
+   ]
+  },
+  {
+   "name": "LinkCopy",
+   "webComponent": "IconLinkCopy",
+   "variant": "default",
+   "resource": "ic_dx_link_copy",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.5"
+    },
+    {
+     "d": "M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.5"
+    }
+   ]
+  },
+  {
+   "name": "Phone",
+   "webComponent": "IconPhone",
+   "variant": "default",
+   "resource": "ic_dx_phone",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5.5 4h3.4l1.5 4.2-2.1 1.6a12.6 12.6 0 0 0 5.9 5.9l1.6-2.1L20 15.1v3.4a1.8 1.8 0 0 1-1.9 1.8C10.6 19.7 4.3 13.4 3.7 5.9A1.8 1.8 0 0 1 5.5 4z"
+    }
+   ]
+  },
+  {
+   "name": "Video",
+   "webComponent": "IconVideo",
+   "variant": "default",
+   "resource": "ic_dx_video",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M6.0 7.0h7.0a2.5 2.5 0 0 1 2.5 2.5v5.0a2.5 2.5 0 0 1 -2.5 2.5h-7.0a2.5 2.5 0 0 1 -2.5 -2.5v-5.0a2.5 2.5 0 0 1 2.5 -2.5z"
+    },
+    {
+     "d": "m15.5 10.8 4.6-2.7a.8.8 0 0 1 1.2.7v6.4a.8.8 0 0 1-1.2.7l-4.6-2.7"
+    }
+   ]
+  },
+  {
+   "name": "Mic",
+   "webComponent": "IconMic",
+   "variant": "default",
+   "resource": "ic_dx_mic",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M12.0 3.5h0.0a3.0 3.0 0 0 1 3.0 3.0v5.0a3.0 3.0 0 0 1 -3.0 3.0h-0.0a3.0 3.0 0 0 1 -3.0 -3.0v-5.0a3.0 3.0 0 0 1 3.0 -3.0z"
+    },
+    {
+     "d": "M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"
+    }
+   ]
+  },
+  {
+   "name": "Compose",
+   "webComponent": "IconCompose",
+   "variant": "default",
+   "resource": "ic_dx_compose",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M13.5 5.5H6a2.5 2.5 0 0 0-2.5 2.5v10A2.5 2.5 0 0 0 6 20.5h10a2.5 2.5 0 0 0 2.5-2.5v-7.5"
+    },
+    {
+     "d": "m14.8 4.2 3.5-1 1 3.5-7.6 7.6-3.9 1 1-3.9 6-7.2z"
+    }
+   ]
+  },
+  {
+   "name": "Sticker",
+   "webComponent": "IconSticker",
+   "variant": "default",
+   "resource": "ic_dx_sticker",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v7.5L13 21H6a2.5 2.5 0 0 1-2.5-2.5V6A1.5 1.5 0 0 1 5 4.5z"
+    },
+    {
+     "d": "M13 21v-6a1.5 1.5 0 0 1 1.5-1.5h6"
+    },
+    {
+     "d": "M8.0 10.0a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M14.0 10.0a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M9.2 13.2a4 4 0 0 0 5.6 0"
+    }
+   ]
+  },
+  {
+   "name": "Gift",
+   "webComponent": "IconGift",
+   "variant": "default",
+   "resource": "ic_dx_gift",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4.0 10.0h16.0v4.0h-16.0z"
+    },
+    {
+     "d": "M5.5 14v6h13v-6M12 10v10M12 10a2.7 2.7 0 1 1 2.7-2.7c0 1.8-2.7 2.7-2.7 2.7zm0 0a2.7 2.7 0 1 0-2.7-2.7c0 1.8 2.7 2.7 2.7 2.7z"
+    }
+   ]
+  },
+  {
+   "name": "Archive",
+   "webComponent": "IconArchive",
+   "variant": "default",
+   "resource": "ic_dx_archive",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4.5 4.5h15.0a1.0 1.0 0 0 1 1.0 1.0v2.5a1.0 1.0 0 0 1 -1.0 1.0h-15.0a1.0 1.0 0 0 1 -1.0 -1.0v-2.5a1.0 1.0 0 0 1 1.0 -1.0z"
+    },
+    {
+     "d": "M5.5 9v9a1.5 1.5 0 0 0 1.5 1.5h10A1.5 1.5 0 0 0 18.5 18V9M9.5 13h5"
+    }
+   ]
+  },
+  {
+   "name": "Reply",
+   "webComponent": "IconReply",
+   "variant": "default",
+   "resource": "ic_dx_reply",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M9.5 6 4.5 11l5 5"
+    },
+    {
+     "d": "M4.5 11H14a5.5 5.5 0 0 1 5.5 5.5V20"
+    }
+   ]
+  },
+  {
+   "name": "Smile",
+   "webComponent": "IconSmile",
+   "variant": "default",
+   "resource": "ic_dx_smile",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "M8.0 10.0a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M14.0 10.0a1.0 1.0 0 1 0 2.0 0a1.0 1.0 0 1 0 -2.0 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M8.4 14a5 5 0 0 0 7.2 0"
+    }
+   ]
+  },
+  {
+   "name": "Attach",
+   "webComponent": "IconAttach",
+   "variant": "default",
+   "resource": "ic_dx_attach",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "m19.5 11.2-7.8 7.8a4.6 4.6 0 0 1-6.5-6.5l7.9-7.9a3.1 3.1 0 0 1 4.4 4.4l-7.8 7.8a1.6 1.6 0 0 1-2.3-2.3l7-7"
+    }
+   ]
+  },
+  {
+   "name": "Menu",
+   "webComponent": "IconMenu",
+   "variant": "default",
+   "resource": "ic_dx_menu",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M4 7h16M4 12h16M4 17h16"
+    }
+   ]
+  },
+  {
+   "name": "ChevronLeft",
+   "webComponent": "IconChevronLeft",
+   "variant": "default",
+   "resource": "ic_dx_chevron_left",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "m14.8 5.5-6.3 6.5 6.3 6.5"
+    }
+   ]
+  },
+  {
+   "name": "ChevronRight",
+   "webComponent": "IconChevronRight",
+   "variant": "default",
+   "resource": "ic_dx_chevron_right",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "m9.2 5.5 6.3 6.5-6.3 6.5"
+    }
+   ]
+  },
+  {
+   "name": "Broadcast",
+   "webComponent": "IconBroadcast",
+   "variant": "default",
+   "resource": "ic_dx_broadcast",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M9.8 12.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    },
+    {
+     "d": "M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 8.6a4.8 4.8 0 0 1 0 6.8M6.2 6.2a8.2 8.2 0 0 0 0 11.6M17.8 6.2a8.2 8.2 0 0 1 0 11.6"
+    }
+   ]
+  },
+  {
+   "name": "Clock",
+   "webComponent": "IconClock",
+   "variant": "default",
+   "resource": "ic_dx_clock",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "M12 7.5V12l3 2"
+    }
+   ]
+  },
+  {
+   "name": "HelpCircle",
+   "webComponent": "IconHelpCircle",
+   "variant": "default",
+   "resource": "ic_dx_help_circle",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "M9.8 9.4a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .8-1 1.7"
+    },
+    {
+     "d": "M10.95 16.6a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0",
+     "fill": "currentColor",
+     "stroke": "none"
+    }
+   ]
+  },
+  {
+   "name": "Translate",
+   "webComponent": "IconTranslate",
+   "variant": "default",
+   "resource": "ic_dx_translate",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 6h9M8.5 4v2c0 3.4-2 6.6-4.5 8.5M6 9.5c1.2 2.3 3.4 4.4 6 5.5"
+    },
+    {
+     "d": "m13 20 4.2-9.5L21.4 20M14.6 16.8h5.2"
+    }
+   ]
+  },
+  {
+   "name": "AtSign",
+   "webComponent": "IconAtSign",
+   "variant": "default",
+   "resource": "ic_dx_at_sign",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M8.4 12.0a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0"
+    },
+    {
+     "d": "M15.6 9.5v5a2.7 2.7 0 0 0 5.4 0V12a8.8 8.8 0 1 0-3.4 6.9"
+    }
+   ]
+  },
+  {
+   "name": "EyeOff",
+   "webComponent": "IconEyeOff",
+   "variant": "default",
+   "resource": "ic_dx_eye_off",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 1.8,
+   "elements": [
+    {
+     "d": "M4 5.5 20 18.5"
+    },
+    {
+     "d": "M10.6 6.2A9.6 9.6 0 0 1 12 6c5.8 0 9.2 6 9.2 6a17.5 17.5 0 0 1-3.4 3.9M6.6 8.4A16.8 16.8 0 0 0 2.8 12S6.2 18 12 18c1.2 0 2.3-.3 3.3-.7"
+    },
+    {
+     "d": "M9.9 9.9a2.9 2.9 0 0 0 4 4"
+    }
+   ]
+  },
+  {
+   "name": "Highlights",
+   "webComponent": "IconHighlights",
+   "variant": "default",
+   "resource": "ic_dx_highlights",
+   "viewBox": "0 0 24 24",
+   "strokeWidth": 2.0,
+   "elements": [
+    {
+     "d": "M3.6999999999999993 12.0a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0"
+    },
+    {
+     "d": "M12 7.8l1.3 2.7 3 .4-2.2 2.1.5 3L12 14.6l-2.6 1.4.5-3-2.2-2.1 3-.4L12 7.8z"
+    }
+   ]
+  }
+ ]
+}
