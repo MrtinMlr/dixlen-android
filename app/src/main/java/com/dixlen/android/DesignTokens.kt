@@ -6,61 +6,89 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 object DesignTokens {
-    object Light {
-        val Accent = Color(0xFF615DFA)
-        val AccentDark = Color(0xFF45437F)
-        val AccentHover = Color(0xFF504CE0)
-        val AccentInk = Color(0xFF453FD6)
-        val AccentLight = Color(0xFFA5A1FF)
-        val AccentSoft = Color(0xFFEEEEFF)
-        val Bg = Color(0xFFFAFAFA)
-        val Border = Color(0xFFE2E2E8)
-        val Danger = Color(0xFFC81E2B)
-        val DangerHover = Color(0xFFB91F2C)
-        val DangerSoft = Color(0xFFFDF0F1)
-        val Divider = Color(0xFFECECF0)
-        val Gold = Color(0xFFFFC107)
-        val Highlight = Color(0xFFF0F0F3)
-        val Like = Color(0xFFFF2D55)
-        val OnAccent = Color(0xFFFFFFFF)
-        val OnDanger = Color(0xFFFFFFFF)
-        val ProgressTrack = Color(0xFFE6E6EC)
-        val Success = Color(0xFF1A9E4B)
-        val Surface = Color(0xFFFFFFFF)
-        val SurfaceAlt = Color(0xFFF5F5F7)
-        val SurfaceHover = Color(0xFFE9E9EE)
-        val Text = Color(0xFF17171C)
-        val TextFaint = Color(0xFF646874)
-        val TextMuted = Color(0xFF4F525E)
-        val Verified = Color(0xFF1D9BF0)
+    interface Palette {
+        val Accent: Color
+        val AccentDark: Color
+        val AccentHover: Color
+        val AccentInk: Color
+        val AccentLight: Color
+        val AccentSoft: Color
+        val Bg: Color
+        val Border: Color
+        val Danger: Color
+        val DangerHover: Color
+        val DangerSoft: Color
+        val Divider: Color
+        val Gold: Color
+        val Highlight: Color
+        val Like: Color
+        val OnAccent: Color
+        val OnDanger: Color
+        val ProgressTrack: Color
+        val Success: Color
+        val Surface: Color
+        val SurfaceAlt: Color
+        val SurfaceHover: Color
+        val Text: Color
+        val TextFaint: Color
+        val TextMuted: Color
+        val Verified: Color
     }
-    object Dark {
-        val Accent = Color(0xFF615DFA)
-        val AccentDark = Color(0xFF45437F)
-        val AccentHover = Color(0xFF504CE0)
-        val AccentInk = Color(0xFFA5A1FF)
-        val AccentLight = Color(0xFFA5A1FF)
-        val AccentSoft = Color(0xFF26244D)
-        val Bg = Color(0xFF0C0C0F)
-        val Border = Color(0xFF282830)
-        val Danger = Color(0xFFFF8A94)
-        val DangerHover = Color(0xFFFFB3BA)
-        val DangerSoft = Color(0xFF33161A)
-        val Divider = Color(0xFF282830)
-        val Gold = Color(0xFFFFC107)
-        val Highlight = Color(0xFF1F1F26)
-        val Like = Color(0xFFFF2D55)
-        val OnAccent = Color(0xFFFFFFFF)
-        val OnDanger = Color(0xFF17171C)
-        val ProgressTrack = Color(0xFF282830)
-        val Success = Color(0xFF1A9E4B)
-        val Surface = Color(0xFF141419)
-        val SurfaceAlt = Color(0xFF1F1F26)
-        val SurfaceHover = Color(0xFF26262E)
-        val Text = Color(0xFFF2F2F4)
-        val TextFaint = Color(0xFF9696A2)
-        val TextMuted = Color(0xFFB8B8C2)
-        val Verified = Color(0xFF1D9BF0)
+    object Light : Palette {
+        override val Accent = Color(0xFF615DFA)
+        override val AccentDark = Color(0xFF45437F)
+        override val AccentHover = Color(0xFF504CE0)
+        override val AccentInk = Color(0xFF453FD6)
+        override val AccentLight = Color(0xFFA5A1FF)
+        override val AccentSoft = Color(0xFFEEEEFF)
+        override val Bg = Color(0xFFFAFAFA)
+        override val Border = Color(0xFFE2E2E8)
+        override val Danger = Color(0xFFC81E2B)
+        override val DangerHover = Color(0xFFB91F2C)
+        override val DangerSoft = Color(0xFFFDF0F1)
+        override val Divider = Color(0xFFECECF0)
+        override val Gold = Color(0xFFFFC107)
+        override val Highlight = Color(0xFFF0F0F3)
+        override val Like = Color(0xFFFF2D55)
+        override val OnAccent = Color(0xFFFFFFFF)
+        override val OnDanger = Color(0xFFFFFFFF)
+        override val ProgressTrack = Color(0xFFE6E6EC)
+        override val Success = Color(0xFF1A9E4B)
+        override val Surface = Color(0xFFFFFFFF)
+        override val SurfaceAlt = Color(0xFFF5F5F7)
+        override val SurfaceHover = Color(0xFFE9E9EE)
+        override val Text = Color(0xFF17171C)
+        override val TextFaint = Color(0xFF646874)
+        override val TextMuted = Color(0xFF4F525E)
+        override val Verified = Color(0xFF1D9BF0)
+    }
+    object Dark : Palette {
+        override val Accent = Color(0xFF615DFA)
+        override val AccentDark = Color(0xFF45437F)
+        override val AccentHover = Color(0xFF504CE0)
+        override val AccentInk = Color(0xFFA5A1FF)
+        override val AccentLight = Color(0xFFA5A1FF)
+        override val AccentSoft = Color(0xFF26244D)
+        override val Bg = Color(0xFF0C0C0F)
+        override val Border = Color(0xFF282830)
+        override val Danger = Color(0xFFFF8A94)
+        override val DangerHover = Color(0xFFFFB3BA)
+        override val DangerSoft = Color(0xFF33161A)
+        override val Divider = Color(0xFF282830)
+        override val Gold = Color(0xFFFFC107)
+        override val Highlight = Color(0xFF1F1F26)
+        override val Like = Color(0xFFFF2D55)
+        override val OnAccent = Color(0xFFFFFFFF)
+        override val OnDanger = Color(0xFF17171C)
+        override val ProgressTrack = Color(0xFF282830)
+        override val Success = Color(0xFF1A9E4B)
+        override val Surface = Color(0xFF141419)
+        override val SurfaceAlt = Color(0xFF1F1F26)
+        override val SurfaceHover = Color(0xFF26262E)
+        override val Text = Color(0xFFF2F2F4)
+        override val TextFaint = Color(0xFF9696A2)
+        override val TextMuted = Color(0xFFB8B8C2)
+        override val Verified = Color(0xFF1D9BF0)
     }
     val StoryRing = listOf(Color(0xFFFFB020), Color(0xFFFF2D78), Color(0xFF615DFA))
     val CoverGradient = listOf(Color(0xFF615DFA), Color(0xFFFA5DA8))
