@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
@@ -21,7 +21,7 @@ data class User(
     val isBot: Boolean = false, val isPrivate: Boolean = false,
     val postsCount: Int = 0, val followersCount: Int = 0, val followingCount: Int = 0,
     val likesCount: Int = 0, val createdAt: Long = 0, val pronouns: String = "",
-    val links: List<String> = emptyList(), val isFollowing: Boolean = false,
+    val links: List<String> = emptyList(), val isFollowing: Boolean = false, val isVerified: Boolean = false,
 )
 
 data class Post(
@@ -84,7 +84,7 @@ fun parseUser(o: JSONObject?): User {
             followingCount = o.int("following_count"),
             likesCount = o.int("likes_count"),
             createdAt = o.long("created_at"), pronouns = o.str("pronouns"),
-            links = links, isFollowing = o.bool("is_following"),
+            links = links, isFollowing = o.bool("is_following"), isVerified = o.bool("is_verified") || o.bool("verified") || o.str("badge")=="verified",
         )
     }
 }

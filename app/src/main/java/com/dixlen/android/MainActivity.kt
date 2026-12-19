@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import android.Manifest
 import android.os.Build
@@ -125,57 +125,34 @@ fun Root() {
     }
 
     val mainTabs = listOf(
-        Screen.Home to ("Home" to Icons.Filled.Home),
-        Screen.Reels to ("Reels" to Icons.Filled.PlayArrow),
-        Screen.Explore to ("Search" to Icons.Filled.Search),
-        Screen.Messages to ("Messages" to Icons.Filled.Send),
+        Screen.Home to ("Home" to DxIcon.Home),
+        Screen.Reels to ("Reels" to DxIcon.Reels),
+        Screen.Messages to ("Messages" to DxIcon.Chat),
+        Screen.Explore to ("Search" to DxIcon.Search),
     )
-    val showBar = screen !is Screen.Thread && screen !is Screen.EditProfile
+    val showBar = screen !is Screen.Thread && screen !is Screen.EditProfile && screen !is Screen.Create
 
     Scaffold(
         bottomBar = {
             if (showBar) {
-                Row(
-                    Modifier.fillMaxWidth()
-                        .background(MaterialTheme.colorScheme.surface)
-                        .padding(horizontal = 8.dp, vertical = 6.dp),
-                    horizontalArrangement = Arrangement.SpaceAround,
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    mainTabs.forEach { (target, labelIcon) ->
-                        val (label, icon) = labelIcon
-                        val active = screen == target
-                        Column(
-                            Modifier.clip(RoundedCornerShape(20.dp))
-                                .background(if (active) Violet.copy(alpha = 0.15f) else Color.Transparent)
-                                .clickable { screen = target }
-                                .padding(horizontal = 14.dp, vertical = 5.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                        ) {
-                            Icon(icon, label, tint = if (active) Violet else MaterialTheme.colorScheme.onSurfaceVariant,
-                                modifier = Modifier.size(26.dp))
-                            Text(label, fontSize = 10.sp,
-                                color = if (active) Violet else MaterialTheme.colorScheme.onSurfaceVariant,
-                                fontWeight = if (active) FontWeight.Bold else FontWeight.Normal)
+                Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface.copy(alpha=.94f))) {
+                    Box(Modifier.fillMaxWidth().height(0.7.dp).background(MaterialTheme.colorScheme.outline))
+                    Row(Modifier.fillMaxWidth().height(56.dp).padding(horizontal=6.dp), horizontalArrangement=Arrangement.SpaceAround, verticalAlignment=Alignment.CenterVertically) {
+                        mainTabs.forEach { (target,labelIcon) ->
+                            val (label,icon)=labelIcon; val active=screen==target
+                            Box(Modifier.weight(1f).height(44.dp),contentAlignment=Alignment.Center) {
+                                Box(Modifier.size(width=56.dp,height=32.dp).clip(RoundedCornerShape(16.dp)).background(if(active) Violet.copy(alpha=.14f) else Color.Transparent).clickable{screen=target},contentAlignment=Alignment.Center) {
+                                    DixlenIcon(icon,if(active) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant,size=26.dp,filled=active)
+                                }
+                            }
+                        }
+                        val profileActive=screen is Screen.Profile && (screen as Screen.Profile).username==api.me?.username
+                        Box(Modifier.weight(1f).height(44.dp),contentAlignment=Alignment.Center) {
+                            Box(Modifier.size(width=56.dp,height=32.dp).clip(RoundedCornerShape(16.dp)).background(if(profileActive) Violet.copy(alpha=.14f) else Color.Transparent).clickable{api.me?.username?.let{screen=Screen.Profile(it)}},contentAlignment=Alignment.Center) {
+                                Avatar(api.me?.avatarUrl,api.me?.displayName?:"Me",26)
+                            }
                         }
                     }
-                    Column(
-                        Modifier.clip(RoundedCornerShape(20.dp))
-                            .clickable { api.me?.username?.let { screen = Screen.Profile(it) } }
-                            .padding(horizontal = 10.dp, vertical = 5.dp),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                    ) {
-                        Avatar(api.me?.avatarUrl, api.me?.displayName ?: "Me", 26)
-                        Text("Profile", fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
-                }
-            }
-        },
-        floatingActionButton = {
-            if (screen == Screen.Home) {
-                Box(Modifier.size(54.dp).clip(CircleShape).background(Violet)
-                    .clickable { screen = Screen.Create }, contentAlignment = Alignment.Center) {
-                    Icon(Icons.Filled.Add, "Create", tint = Color.White)
                 }
             }
         },
@@ -222,12 +199,13 @@ fun Root() {
             }
         }
     }
+    UpdateBanner(api)
 }
 
 @Composable
 private fun BackRow(title: String, back: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(6.dp), verticalAlignment = Alignment.CenterVertically) {
-        IconButton(onClick = back) { Icon(Icons.Filled.ArrowBack, "Back") }
+        IconButton(onClick = back) { DixlenIcon(DxIcon.Back, MaterialTheme.colorScheme.onSurface, size=25.dp) }
         Text(title, fontWeight = FontWeight.Bold, fontSize = 17.sp)
     }
 }
@@ -251,12 +229,9 @@ fun AuthScreen(api: Api, done: () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
-        Box(Modifier.size(84.dp).clip(RoundedCornerShape(24.dp)).background(Violet),
-            contentAlignment = Alignment.Center) {
-            Text("D", color = Color.White, fontSize = 46.sp, fontWeight = FontWeight.Bold)
-        }
+DixlenMark(76.dp)
         Spacer(Modifier.height(16.dp))
-        Text("Dixlen", fontSize = 32.sp, fontWeight = FontWeight.Bold, color = Violet)
+        Text("Dixlen", fontSize = 34.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
         Text("Your DM text, readable by exactly two people.",
             color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         Spacer(Modifier.height(28.dp))
@@ -279,7 +254,7 @@ fun AuthScreen(api: Api, done: () -> Unit) {
                 Text("Two-factor code", fontWeight = FontWeight.Bold, fontSize = 17.sp)
                 Spacer(Modifier.height(12.dp))
                 OutlinedTextField(totp, { totp = it.filter { c -> c.isDigit() }.take(6) },
-                    label = { Text("6-digit code") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    label = { Text("6-digit code") }, singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
                 ErrorBar(error) { error = null }
                 Spacer(Modifier.height(12.dp))
                 Button(onClick = {
@@ -297,15 +272,15 @@ fun AuthScreen(api: Api, done: () -> Unit) {
             else -> {
                 if (mode == "register") {
                     OutlinedTextField(displayName, { displayName = it }, label = { Text("Name") },
-                        singleLine = true, modifier = Modifier.fillMaxWidth())
+                        singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
                     Spacer(Modifier.height(10.dp))
                 }
                 OutlinedTextField(username, { username = it.trim() }, label = { Text("Username") },
-                    singleLine = true, modifier = Modifier.fillMaxWidth())
+                    singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
                 Spacer(Modifier.height(10.dp))
                 OutlinedTextField(password, { password = it }, label = { Text("Password") },
                     singleLine = true, visualTransformation = PasswordVisualTransformation(),
-                    modifier = Modifier.fillMaxWidth())
+                    modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
                 if (mode == "register") {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(ageOk, { ageOk = it })
@@ -407,13 +382,13 @@ fun EditProfileScreen(api: Api, store: SecureStore, done: () -> Unit) {
         }
         Spacer(Modifier.height(16.dp))
         OutlinedTextField(name, { name = it }, label = { Text("Name") },
-            singleLine = true, modifier = Modifier.fillMaxWidth())
+            singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
         Spacer(Modifier.height(10.dp))
         OutlinedTextField(me?.username ?: "", {}, label = { Text("Username") },
-            singleLine = true, enabled = false, modifier = Modifier.fillMaxWidth())
+            singleLine = true, enabled = false, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
         Spacer(Modifier.height(10.dp))
         OutlinedTextField(pronouns, { pronouns = it }, label = { Text("Pronouns") },
-            singleLine = true, modifier = Modifier.fillMaxWidth())
+            singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
         Spacer(Modifier.height(10.dp))
         OutlinedTextField(bio, { bio = it }, label = { Text("Bio") },
             modifier = Modifier.fillMaxWidth(), minLines = 2)

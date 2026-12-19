@@ -10,11 +10,11 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "ir.dixlen.app"
+    namespace = "com.dixlen.android"
     compileSdk = 35
     buildToolsVersion = "35.0.0"
     defaultConfig {
-        applicationId = "ir.dixlen.app"
+        applicationId = "com.dixlen.android"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

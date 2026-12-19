@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -38,16 +38,16 @@ val VioletDark = Color(0xFF4A47D6)
 fun DixlenTheme(dark: Boolean, content: @Composable () -> Unit) {
     val scheme = if (dark) darkColorScheme(
         primary = Violet, onPrimary = Color.White,
-        background = Color(0xFF0B0B12), surface = Color(0xFF15151F),
-        surfaceVariant = Color(0xFF1E1E2B), onBackground = Color(0xFFF2F2F7),
-        onSurface = Color(0xFFF2F2F7), onSurfaceVariant = Color(0xFF9A9AB0),
-        outline = Color(0xFF2A2A3A),
+        background = Color.Black, surface = Color.Black,
+        surfaceVariant = Color(0xFF1C1C22), onBackground = Color(0xFFF5F5F7),
+        onSurface = Color(0xFFF5F5F7), onSurfaceVariant = Color(0xFFA7A7B3),
+        outline = Color(0xFF26262E),
     ) else lightColorScheme(
         primary = Violet, onPrimary = Color.White,
         background = Color.White, surface = Color.White,
-        surfaceVariant = Color(0xFFF2F2F7), onBackground = Color(0xFF111118),
-        onSurface = Color(0xFF111118), onSurfaceVariant = Color(0xFF6B6B7E),
-        outline = Color(0xFFE3E3EC),
+        surfaceVariant = Color(0xFFF0F0F5), onBackground = Color(0xFF0F0F14),
+        onSurface = Color(0xFF0F0F14), onSurfaceVariant = Color(0xFF737380),
+        outline = Color(0xFFE4E4EA),
     )
     MaterialTheme(colorScheme = scheme, content = content)
 }
@@ -55,7 +55,7 @@ fun DixlenTheme(dark: Boolean, content: @Composable () -> Unit) {
 @Composable
 fun Avatar(url: String?, name: String, size: Int = 44, ring: Boolean = false, onClick: (() -> Unit)? = null) {
     val mod = Modifier.size(size.dp)
-        .then(if (ring) Modifier.background(Brush.linearGradient(listOf(Violet, Color(0xFFFA5DA8))), CircleShape).padding(2.5.dp) else Modifier)
+        .then(if (ring) Modifier.background(Brush.linearGradient(listOf(Color(0xFFFFB020), Color(0xFFFF2D78), Violet)), CircleShape).padding(2.5.dp) else Modifier)
         .clip(CircleShape)
         .background(Violet.copy(alpha = 0.25f))
         .then(if (onClick != null) Modifier.clickable { onClick() } else Modifier)
@@ -72,11 +72,17 @@ fun Avatar(url: String?, name: String, size: Int = 44, ring: Boolean = false, on
 
 @Composable
 fun LoadingBox(text: String = "Loading…") {
-    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            CircularProgressIndicator(color = Violet)
-            Spacer(Modifier.height(12.dp))
-            Text(text, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Column(Modifier.fillMaxSize().padding(top = 10.dp)) {
+        Row(Modifier.padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(40.dp).clip(CircleShape).background(MaterialTheme.colorScheme.surfaceVariant))
+            Spacer(Modifier.width(10.dp))
+            Column { Box(Modifier.width(120.dp).height(12.dp).clip(RoundedCornerShape(6.dp)).background(MaterialTheme.colorScheme.surfaceVariant)); Spacer(Modifier.height(7.dp)); Box(Modifier.width(76.dp).height(10.dp).clip(RoundedCornerShape(5.dp)).background(MaterialTheme.colorScheme.surfaceVariant)) }
+        }
+        Spacer(Modifier.height(12.dp))
+        Box(Modifier.fillMaxWidth().height(360.dp).background(MaterialTheme.colorScheme.surfaceVariant))
+        Spacer(Modifier.height(14.dp))
+        Row(Modifier.padding(horizontal = 12.dp), horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(18.dp)) {
+            repeat(4) { Box(Modifier.size(26.dp).clip(CircleShape).background(MaterialTheme.colorScheme.surfaceVariant)) }
         }
     }
 }

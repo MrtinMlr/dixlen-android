@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -107,16 +107,16 @@ fun HomeScreen(api: Api, openProfile: (String) -> Unit, openCreate: () -> Unit) 
             Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            IconButton(onClick = openCreate) { Icon(Icons.Filled.Add, "Create") }
-            Text("Dixlen", fontWeight = FontWeight.Bold, fontSize = 22.sp, color = Violet,
+            IconButton(onClick = openCreate) { DixlenIcon(DxIcon.Plus, MaterialTheme.colorScheme.onSurface, size=27.dp) }
+            Text("Dixlen", fontWeight = FontWeight.Bold, fontSize = 22.sp, color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
-            Spacer(Modifier.width(48.dp))
+            IconButton(onClick = {}) { DixlenIcon(DxIcon.Bell, MaterialTheme.colorScheme.onSurface, size=26.dp) }
         }
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
+        Row(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=6.dp).clip(RoundedCornerShape(22.dp)).background(MaterialTheme.colorScheme.surfaceVariant).padding(3.dp)) {
             listOf("For you", "Following").forEachIndexed { i, label ->
-                TextButton(onClick = { tab = i }) {
-                    Text(label, fontWeight = if (tab == i) FontWeight.Bold else FontWeight.Normal,
-                        color = if (tab == i) Violet else MaterialTheme.colorScheme.onSurfaceVariant)
+                Box(Modifier.weight(1f).height(34.dp).clip(RoundedCornerShape(19.dp)).background(if(tab==i) MaterialTheme.colorScheme.surface else Color.Transparent).clickable{tab=i},contentAlignment=Alignment.Center) {
+                    Text(label, fontWeight = if (tab == i) FontWeight.Bold else FontWeight.Medium, fontSize=14.sp,
+                        color = if (tab == i) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
@@ -125,10 +125,16 @@ fun HomeScreen(api: Api, openProfile: (String) -> Unit, openCreate: () -> Unit) 
             if (loading && posts.isEmpty()) LoadingBox()
             else if (posts.isEmpty() && stories.isEmpty()) EmptyBox("Nothing here yet", "Follow people or post the first thing.")
             else LazyColumn(Modifier.fillMaxSize()) {
-                if (stories.isNotEmpty()) {
+                if (true) {
                     item {
                         LazyRow(Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
                             horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                            item {
+                                Column(horizontalAlignment=Alignment.CenterHorizontally,modifier=Modifier.clickable{openCreate()}) {
+                                    Box(contentAlignment=Alignment.BottomEnd) { Avatar(api.me?.avatarUrl,api.me?.displayName?:"You",62); Box(Modifier.size(20.dp).clip(CircleShape).background(Violet),contentAlignment=Alignment.Center){DixlenIcon(DxIcon.Plus,Color.White,size=13.dp)} }
+                                    Spacer(Modifier.height(4.dp)); Text("Your story",fontSize=11.sp,modifier=Modifier.width(64.dp),textAlign=androidx.compose.ui.text.style.TextAlign.Center)
+                                }
+                            }
                             items(stories, key = { it.id }) { story ->
                                 Column(horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.clickable { openProfile(story.author.username) }) {
@@ -177,12 +183,12 @@ fun PostCard(api: Api, post: Post, openProfile: (String) -> Unit, onUpdate: (Pos
         Row(Modifier.padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Avatar(post.author.avatarUrl, post.author.displayName, 40) { openProfile(post.author.username) }
             Spacer(Modifier.width(10.dp))
-            Column(Modifier.weight(1f).clickable { openProfile(post.author.username) }) {
-                Text(post.author.displayName, fontWeight = FontWeight.SemiBold, maxLines = 1)
-                Text("@${post.author.username} · ${timeAgo(post.createdAt)}", fontSize = 12.sp,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Row(Modifier.weight(1f).clickable { openProfile(post.author.username) },verticalAlignment=Alignment.CenterVertically) {
+                Text(post.author.username, fontWeight = FontWeight.Bold, fontSize=14.sp, maxLines = 1)
+                if(post.author.isVerified){Spacer(Modifier.width(4.dp));VerifiedBadge()}
+                Spacer(Modifier.width(6.dp)); Text(timeAgo(post.createdAt), fontSize = 13.sp,color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            Icon(Icons.Filled.MoreVert, "More", tint = MaterialTheme.colorScheme.onSurfaceVariant)
+            DixlenIcon(DxIcon.Dots,MaterialTheme.colorScheme.onSurface,size=24.dp)
         }
         Spacer(Modifier.height(8.dp))
         if (!post.mediaUrl.isNullOrEmpty()) {
@@ -197,17 +203,16 @@ fun PostCard(api: Api, post: Post, openProfile: (String) -> Unit, onUpdate: (Pos
         }
         Row(Modifier.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = { toggleLike() }) {
-                Icon(if (liked) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, "Like",
-                    tint = if (liked) Color(0xFFFF2D55) else MaterialTheme.colorScheme.onSurface)
+                DixlenIcon(DxIcon.Heart,if(liked) Color(0xFFFF2D55) else MaterialTheme.colorScheme.onSurface,size=27.dp,filled=liked)
             }
             Text(countLabel(likes), fontSize = 13.sp)
             IconButton(onClick = { showComments = !showComments }) {
-                Text("💬", fontSize = 18.sp)
+                DixlenIcon(DxIcon.Comment,MaterialTheme.colorScheme.onSurface,size=26.dp)
             }
             Text(countLabel(post.commentCount), fontSize = 13.sp)
             IconButton(onClick = {
                 scope.launch { runCatching { api.call("POST", "/posts/${post.id}/share", JSONObject()) } }
-            }) { Icon(Icons.Filled.Send, "Share") }
+            }) { DixlenIcon(DxIcon.Share,MaterialTheme.colorScheme.onSurface,size=26.dp) }
             Spacer(Modifier.weight(1f))
             IconButton(onClick = {
                 val next = !saved; saved = next
@@ -218,11 +223,11 @@ fun PostCard(api: Api, post: Post, openProfile: (String) -> Unit, onUpdate: (Pos
                     }.onFailure { saved = !next }
                 }
             }) {
-                Text(if (saved) "🔖" else "🏷️", fontSize = 20.sp)
+                DixlenIcon(DxIcon.Bookmark,if(saved) Color(0xFFFFC107) else MaterialTheme.colorScheme.onSurface,size=26.dp,filled=saved)
             }
         }
         if (post.caption.isNotBlank()) {
-            Text(post.caption, Modifier.padding(horizontal = 14.dp), fontSize = 14.sp)
+            Row(Modifier.padding(horizontal=14.dp)) { Text(post.author.username+" ",fontWeight=FontWeight.Bold,fontSize=14.sp); Text(post.caption,fontSize=14.sp) }
         }
         if (showComments) CommentsSection(api, post.id)
     }
@@ -318,46 +323,48 @@ fun ReelsScreen(api: Api, openProfile: (String) -> Unit) {
                     val active = pager.currentPage == page
                     var liked by remember(reel.id) { mutableStateOf(reel.likedByMe) }
                     var likes by remember(reel.id) { mutableStateOf(reel.likeCount) }
+                    var golden by remember(reel.id){mutableStateOf(false)}
+                    var saved by remember(reel.id){mutableStateOf(reel.savedByMe)}
+                    var showComments by remember(reel.id){mutableStateOf(false)}
                     LaunchedEffect(active) {
                         if (active) runCatching { api.call("POST", "/posts/${reel.id}/view", JSONObject()) }
                     }
                     Box(Modifier.fillMaxSize()) {
                         reel.mediaUrl?.let { VideoPlayer(it, autoPlay = active, loop = true) }
-                        Column(
-                            Modifier.align(Alignment.CenterEnd).padding(end = 10.dp, bottom = 90.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(18.dp),
-                        ) {
-                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                Box(Modifier.size(52.dp).clip(CircleShape)
-                                    .background(Color.Black.copy(alpha = 0.35f))
-                                    .clickable {
-                                        val next = !liked; liked = next; likes += if (next) 1 else -1
-                                        scope.launch {
-                                            runCatching {
+                        Column(Modifier.align(Alignment.BottomEnd).padding(end=8.dp,bottom=18.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(18.dp)) {
+                            Column(horizontalAlignment=Alignment.CenterHorizontally) {
+                                Box(Modifier.size(48.dp).combinedClickable(
+                                    onClick = {
+                                        if (golden) golden = false else {
+                                            val next = !liked; liked = next; likes += if (next) 1 else -1
+                                            scope.launch { runCatching {
                                                 if (next) api.call("POST", "/posts/${reel.id}/reactions", JSONObject().put("reaction", "like"))
                                                 else api.call("DELETE", "/posts/${reel.id}/reactions", JSONObject())
-                                            }
+                                            } }
                                         }
-                                    }, contentAlignment = Alignment.Center) {
-                                    Icon(if (liked) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
-                                        "Like", tint = if (liked) Color(0xFFFF2D55) else Color.White,
-                                        modifier = Modifier.size(30.dp))
+                                    },
+                                    onLongClick = {
+                                        golden = true
+                                        if (!liked) { liked = true; likes++
+                                            scope.launch { runCatching { api.call("POST", "/posts/${reel.id}/reactions", JSONObject().put("reaction", "like")) } }
+                                        }
+                                    }
+                                ), contentAlignment = Alignment.Center) {
+                                    DixlenIcon(DxIcon.Heart, if (golden) Color(0xFFFFC107) else if (liked) Color(0xFFFF2D55) else Color.White, size = 28.dp, filled = liked || golden)
                                 }
-                                Text(countLabel(likes), color = Color.White, fontSize = 12.sp)
+                                Text(countLabel(likes),color=Color.White,fontSize=12.sp,fontWeight=FontWeight.SemiBold)
                             }
-                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                Text("💬", fontSize = 28.sp)
-                                Text(countLabel(reel.commentCount), color = Color.White, fontSize = 12.sp)
-                            }
-                            Icon(Icons.Filled.Send, "Share", tint = Color.White, modifier = Modifier.size(30.dp))
-                            Avatar(reel.author.avatarUrl, reel.author.displayName, 40) { openProfile(reel.author.username) }
+                            Column(horizontalAlignment=Alignment.CenterHorizontally){Box(Modifier.size(48.dp).clickable{showComments=true},contentAlignment=Alignment.Center){DixlenIcon(DxIcon.Comment,Color.White,size=28.dp)};Text(countLabel(reel.commentCount),color=Color.White,fontSize=12.sp,fontWeight=FontWeight.SemiBold)}
+                            Box(Modifier.size(48.dp).clickable{val next=!saved;saved=next;scope.launch{runCatching{if(next)api.call("POST","/posts/${reel.id}/save",JSONObject()) else api.call("DELETE","/posts/${reel.id}/save",JSONObject())}}},contentAlignment=Alignment.Center){DixlenIcon(DxIcon.Bookmark,if(saved)Color(0xFFFFC107) else Color.White,size=28.dp,filled=saved)}
+                            Box(Modifier.size(48.dp).clickable{scope.launch{runCatching{api.call("POST","/posts/${reel.id}/share",JSONObject())}}},contentAlignment=Alignment.Center){DixlenIcon(DxIcon.Share,Color.White,size=28.dp)}
+                            Box(Modifier.size(40.dp).clip(CircleShape).background(Color.White.copy(alpha=.16f)),contentAlignment=Alignment.Center){Avatar(reel.author.avatarUrl,reel.author.displayName,36){openProfile(reel.author.username)}}
                         }
-                        Column(Modifier.align(Alignment.BottomStart).padding(14.dp).padding(bottom = 24.dp)) {
+                        if(showComments){Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha=.35f)).clickable{showComments=false});Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(430.dp).clip(RoundedCornerShape(topStart=24.dp,topEnd=24.dp)).background(MaterialTheme.colorScheme.surface).padding(top=10.dp)){Box(Modifier.align(Alignment.CenterHorizontally).size(width=36.dp,height=5.dp).clip(RoundedCornerShape(3.dp)).background(MaterialTheme.colorScheme.outline));Text("Comments",fontWeight=FontWeight.Bold,modifier=Modifier.padding(16.dp));CommentsSection(api,reel.id)}}
+                        Column(Modifier.align(Alignment.BottomStart).padding(start=14.dp,end=72.dp,bottom=18.dp)) {
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Avatar(reel.author.avatarUrl, reel.author.displayName, 34) { openProfile(reel.author.username) }
                                 Spacer(Modifier.width(8.dp))
-                                Text(reel.author.username, color = Color.White, fontWeight = FontWeight.Bold)
+                                Text(reel.author.username, color = Color.White, fontWeight = FontWeight.Bold); if(reel.author.isVerified){Spacer(Modifier.width(4.dp));VerifiedBadge()}; Spacer(Modifier.width(8.dp)); Text("Follow",color=Color.White,fontSize=12.sp,fontWeight=FontWeight.Bold,modifier=Modifier.clip(RoundedCornerShape(8.dp)).background(Color.White.copy(alpha=.18f)).padding(horizontal=10.dp,vertical=5.dp))
                             }
                             if (reel.caption.isNotBlank()) {
                                 Spacer(Modifier.height(6.dp))
@@ -365,7 +372,7 @@ fun ReelsScreen(api: Api, openProfile: (String) -> Unit) {
                             }
                             reel.audioTitle?.let {
                                 Spacer(Modifier.height(4.dp))
-                                Text("♪ $it", color = Color.White.copy(alpha = 0.85f), fontSize = 12.sp)
+                                Row(verticalAlignment=Alignment.CenterVertically){DixlenIcon(DxIcon.Music,Color.White,size=15.dp);Spacer(Modifier.width(5.dp));Text(it,color=Color.White.copy(alpha=.9f),fontSize=12.sp,maxLines=1)}
                             }
                         }
                     }
@@ -406,11 +413,11 @@ fun ExploreScreen(api: Api, openProfile: (String) -> Unit) {
 
     Column(Modifier.fillMaxSize()) {
         OutlinedTextField(
-            query, { query = it }, placeholder = { Text("Search people") },
-            leadingIcon = { Icon(Icons.Filled.Search, "Search") },
+            query, { query = it }, placeholder = { Text("Search") },
+            leadingIcon = { DixlenIcon(DxIcon.Search,MaterialTheme.colorScheme.onSurfaceVariant,size=22.dp) },
             singleLine = true,
             modifier = Modifier.fillMaxWidth().padding(12.dp),
-            shape = RoundedCornerShape(14.dp),
+            shape = RoundedCornerShape(22.dp),
         )
         ErrorBar(error) { scope.launch { load() } }
         if (users.isNotEmpty()) {
@@ -444,12 +451,12 @@ fun ExploreScreen(api: Api, openProfile: (String) -> Unit) {
                             contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
                     } else {
                         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                            Icon(Icons.Filled.PlayArrow, null, tint = Color.White)
+                            DixlenIcon(DxIcon.Play,Color.White,size=24.dp)
                         }
                     }
                     Row(Modifier.align(Alignment.BottomStart).padding(6.dp),
                         verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.Filled.PlayArrow, null, tint = Color.White, modifier = Modifier.size(14.dp))
+                        DixlenIcon(DxIcon.Play,Color.White,size=14.dp)
                         Text(countLabel(post.viewCount), color = Color.White, fontSize = 11.sp)
                     }
                 }
@@ -495,7 +502,7 @@ fun ProfileScreen(
         if (u == null) { EmptyBox("Profile not found", "This account may not exist."); return@Column }
         LazyColumn(Modifier.fillMaxSize()) {
             item {
-                Box(Modifier.fillMaxWidth().height(120.dp)
+                Box(Modifier.fillMaxWidth().height(132.dp)
                     .background(androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(Violet, Color(0xFFFA5DA8))))) {
                     u.coverUrl?.let {
                         AsyncImage(model = it, contentDescription = null,
@@ -504,18 +511,15 @@ fun ProfileScreen(
                 }
                 Column(Modifier.padding(horizontal = 16.dp)) {
                     Row(verticalAlignment = Alignment.Bottom) {
-                        Box(Modifier.padding(top = 0.dp)) {
-                            Avatar(u.avatarUrl, u.displayName, 84, ring = true)
-                        }
+                        Box(Modifier.padding(top=0.dp).clip(CircleShape).background(MaterialTheme.colorScheme.background).padding(3.dp)) { Avatar(u.avatarUrl,u.displayName,86,ring=true) }
                         Spacer(Modifier.weight(1f))
-                        Row(horizontalArrangement = Arrangement.spacedBy(18.dp)) {
-                            Stat(u.postsCount, "Posts"); Stat(u.followersCount, "Followers")
-                            Stat(u.followingCount, "Following"); Stat(u.likesCount, "Likes")
+                        Row(Modifier.clip(RoundedCornerShape(18.dp)).background(MaterialTheme.colorScheme.surfaceVariant).padding(horizontal=14.dp,vertical=10.dp),horizontalArrangement=Arrangement.spacedBy(16.dp)) {
+                            Stat(u.postsCount,"Posts");Stat(u.followersCount,"Followers");Stat(u.followingCount,"Following");Stat(u.likesCount,"Likes")
                         }
                     }
                     Spacer(Modifier.height(8.dp))
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(u.displayName, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+                        Text(u.displayName, fontWeight = FontWeight.Bold, fontSize = 21.sp); if(u.isVerified){Spacer(Modifier.width(5.dp));VerifiedBadge(18.dp);Spacer(Modifier.width(5.dp));DixlenMark(18.dp)}
                         if (u.pronouns.isNotBlank()) {
                             Spacer(Modifier.width(8.dp))
                             Text(u.pronouns, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 12.sp)
@@ -566,9 +570,9 @@ fun ProfileScreen(
                     Spacer(Modifier.height(14.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
                         listOf("Posts", "Reels", "Reposts", "Shop").forEachIndexed { i, label ->
-                            TextButton(onClick = { tab = i }) {
-                                Text(label, fontWeight = if (tab == i) FontWeight.Bold else FontWeight.Normal,
-                                    color = if (tab == i) Violet else MaterialTheme.colorScheme.onSurfaceVariant)
+                            Column(Modifier.weight(1f).clickable{tab=i}.padding(top=8.dp),horizontalAlignment=Alignment.CenterHorizontally) {
+                                Text(label,fontWeight=if(tab==i)FontWeight.Bold else FontWeight.Medium,fontSize=14.sp,color=if(tab==i)MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
+                                Spacer(Modifier.height(8.dp)); Box(Modifier.fillMaxWidth().height(2.dp).background(if(tab==i)Violet else MaterialTheme.colorScheme.outline))
                             }
                         }
                     }
@@ -647,7 +651,7 @@ fun CreateScreen(api: Api, done: () -> Unit) {
             }, contentAlignment = Alignment.Center) {
             val uri = mediaUri
             if (uri == null) Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Icon(Icons.Filled.Add, null, modifier = Modifier.size(40.dp), tint = Violet)
+                DixlenIcon(DxIcon.Plus,Violet,size=40.dp)
                 Text("Choose photo or video", color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text("Full gallery access, no browser limits", fontSize = 12.sp,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)

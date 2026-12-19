@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import android.app.NotificationChannel
 import android.app.NotificationManager

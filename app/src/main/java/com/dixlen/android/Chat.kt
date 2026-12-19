@@ -1,4 +1,4 @@
-package ir.dixlen.app
+package com.dixlen.android
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -139,15 +139,10 @@ fun MessagesScreen(api: Api, openThread: (Conversation) -> Unit, openProfile: (S
             modifier = Modifier.fillMaxWidth().padding(14.dp),
             textAlign = androidx.compose.ui.text.style.TextAlign.Center)
         OutlinedTextField(query, { query = it }, placeholder = { Text("Search people to message") },
-            leadingIcon = { Icon(Icons.Filled.Search, null) }, singleLine = true,
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp), shape = RoundedCornerShape(14.dp))
-        Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), horizontalArrangement = Arrangement.Center) {
-            listOf("All", "Unread", "Groups", "Channels").forEach { f ->
-                TextButton(onClick = { folder = f }) {
-                    Text(f, fontWeight = if (folder == f) FontWeight.Bold else FontWeight.Normal,
-                        color = if (folder == f) Violet else MaterialTheme.colorScheme.onSurfaceVariant)
-                }
-            }
+            leadingIcon = { DixlenIcon(DxIcon.Search,MaterialTheme.colorScheme.onSurfaceVariant,size=22.dp) }, singleLine = true,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp), shape = RoundedCornerShape(22.dp))
+        Row(Modifier.fillMaxWidth().padding(horizontal=12.dp,vertical=8.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+            listOf("All","Unread","Groups","Channels").forEach{f->Box(Modifier.clip(RoundedCornerShape(18.dp)).background(if(folder==f)Violet else MaterialTheme.colorScheme.surfaceVariant).clickable{folder=f}.padding(horizontal=14.dp,vertical=8.dp)){Text(f,fontSize=13.sp,fontWeight=FontWeight.SemiBold,color=if(folder==f)Color.White else MaterialTheme.colorScheme.onSurfaceVariant)}}
         }
         ErrorBar(error) { scope.launch { load() } }
         if (found.isNotEmpty()) {
@@ -189,7 +184,7 @@ fun MessagesScreen(api: Api, openThread: (Conversation) -> Unit, openProfile: (S
                         Text(conv.displayTitle, fontWeight = FontWeight.SemiBold, maxLines = 1)
                         Text(
                             when {
-                                conv.lastEnc -> "🔒 Encrypted message"
+                                conv.lastEnc -> "Encrypted message"
                                 !conv.lastBody.isNullOrBlank() -> conv.lastBody
                                 conv.kind == "group" -> "${conv.memberCount} members"
                                 conv.kind == "channel" -> "Channel"
@@ -268,8 +263,8 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
     fun displayBody(m: Message): String {
         if (!m.enc) return m.body ?: ""
         val key = myKey; val peer = peerKey
-        if (key == null || peer == null || m.body == null || m.iv == null) return "🔒 Encrypted message"
-        return E2E.decrypt(key.first, peer, conv.id, m.body, m.iv) ?: "🔒 Can't decrypt on this device"
+        if (key == null || peer == null || m.body == null || m.iv == null) return "Encrypted message"
+        return E2E.decrypt(key.first, peer, conv.id, m.body, m.iv) ?: "Can't decrypt on this device"
     }
 
     suspend fun sendPayload(payload: JSONObject) {
@@ -297,15 +292,15 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
     }
 
     Column(Modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = back) { Icon(Icons.Filled.ArrowBack, "Back") }
+        Row(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface.copy(alpha=.94f)).padding(horizontal=6.dp,vertical=7.dp), verticalAlignment = Alignment.CenterVertically) {
+            IconButton(onClick = back) { DixlenIcon(DxIcon.Back,MaterialTheme.colorScheme.onSurface,size=25.dp) }
             Avatar(conv.displayAvatar, conv.displayTitle, 40)
             Spacer(Modifier.width(10.dp))
             Column(Modifier.weight(1f)) {
                 Text(conv.displayTitle, fontWeight = FontWeight.Bold, maxLines = 1)
                 Text(
                     when {
-                        isDm && peerKey != null -> "🔒 End-to-end encrypted"
+                        isDm && peerKey != null -> "online"
                         conv.kind == "group" -> "${conv.memberCount} members"
                         conv.kind == "channel" -> "Channel"
                         else -> "@${conv.otherUsername ?: ""}"
@@ -322,7 +317,7 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
                 Row(Modifier.fillMaxWidth(),
                     horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start) {
                     Column(
-                        Modifier.clip(RoundedCornerShape(16.dp))
+                        Modifier.clip(RoundedCornerShape(topStart=18.dp,topEnd=18.dp,bottomStart=if(mine)18.dp else 5.dp,bottomEnd=if(mine)5.dp else 18.dp))
                             .background(if (mine) Violet else MaterialTheme.colorScheme.surfaceVariant)
                             .padding(horizontal = 12.dp, vertical = 8.dp)
                             .widthInMax(300),
@@ -341,7 +336,7 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
                                     .clip(RoundedCornerShape(12.dp)).background(Color.Black)) {
                                     VideoPlayer(m.mediaUrl, autoPlay = false, loop = false)
                                 }
-                                else -> Text("📎 ${m.mediaName ?: "File"}",
+                                else -> Text(m.mediaName ?: "File",
                                     color = if (mine) Color.White else MaterialTheme.colorScheme.onSurface)
                             }
                         }
@@ -358,14 +353,14 @@ fun ThreadScreen(api: Api, store: SecureStore, conv: Conversation, back: () -> U
         }
         Row(Modifier.fillMaxWidth().padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = { showAttach = true }) {
-                Icon(Icons.Filled.Add, "Attach", tint = Violet)
+                DixlenIcon(DxIcon.Attach,MaterialTheme.colorScheme.onSurfaceVariant,size=26.dp)
             }
             OutlinedTextField(draft, { draft = it }, placeholder = { Text("Message") },
                 modifier = Modifier.weight(1f), shape = RoundedCornerShape(24.dp), maxLines = 4)
             Spacer(Modifier.width(6.dp))
             Box(Modifier.size(48.dp).clip(CircleShape).background(Violet)
                 .clickable { sendText(draft) }, contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.Send, "Send", tint = Color.White)
+                DixlenIcon(DxIcon.Send,Color.White,size=23.dp,filled=true)
             }
         }
     }
@@ -487,7 +482,7 @@ fun AttachSheet(api: Api, onSendText: (String) -> Unit, onSendMedia: (Uri, Strin
                                         }
                                 }
                                 if (loc != null) {
-                                    onSendText("📍 https://maps.google.com/?q=${loc.latitude},${loc.longitude}")
+                                    onSendText("https://maps.google.com/?q=${loc.latitude},${loc.longitude}")
                                 } else status = "Location not available yet. Turn GPS on and retry."
                             }
                         }
@@ -515,7 +510,7 @@ fun AttachSheet(api: Api, onSendText: (String) -> Unit, onSendMedia: (Uri, Strin
             .background(MaterialTheme.colorScheme.surfaceVariant)
             .padding(6.dp),
             horizontalArrangement = Arrangement.SpaceEvenly) {
-            listOf("Gallery" to "🖼", "File" to "📄", "Location" to "📍", "Contact" to "👤", "Music" to "🎵")
+            listOf("Gallery" to DxIcon.Grid, "File" to DxIcon.Attach, "Location" to DxIcon.Search, "Contact" to DxIcon.User, "Music" to DxIcon.Music)
                 .forEach { (label, icon) ->
                     Column(
                         Modifier.clip(RoundedCornerShape(22.dp))
@@ -524,7 +519,7 @@ fun AttachSheet(api: Api, onSendText: (String) -> Unit, onSendMedia: (Uri, Strin
                             .padding(horizontal = 12.dp, vertical = 6.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
-                        Text(icon, fontSize = 18.sp)
+                        DixlenIcon(icon,if(tab==label)Violet else MaterialTheme.colorScheme.onSurfaceVariant,size=22.dp)
                         Text(label, fontSize = 11.sp,
                             fontWeight = if (tab == label) FontWeight.Bold else FontWeight.Normal,
                             color = if (tab == label) Violet else MaterialTheme.colorScheme.onSurfaceVariant)
@@ -575,12 +570,12 @@ private fun ContactTab(api: Api, onSendText: (String) -> Unit, requestPermission
                 colors = ButtonDefaults.buttonColors(containerColor = Violet)) { Text("Allow contacts") }
         } else {
             OutlinedTextField(query, { query = it }, placeholder = { Text("Search contacts") },
-                singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp))
+                singleLine = true, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(22.dp))
             if (!loaded) Text("Loading contacts…", color = MaterialTheme.colorScheme.onSurfaceVariant)
             else LazyColumn(Modifier.heightIn(max = 320.dp)) {
                 items(contacts.filter { query.isBlank() || it.first.contains(query, true) },
                     key = { it.second }) { (name, number) ->
-                    Row(Modifier.fillMaxWidth().clickable { onSendText("👤 $name\n$number") }
+                    Row(Modifier.fillMaxWidth().clickable { onSendText("$name\n$number") }
                         .padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                         Avatar(null, name, 42)
                         Spacer(Modifier.width(10.dp))
